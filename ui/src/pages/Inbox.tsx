@@ -31,15 +31,15 @@ function FollowupBadgeChips({ badges }: { badges: FollowupBadges }) {
   return (
     <>
       {badges.escalation && (
-        <span className="px-2 py-0.5 rounded-full text-xs
+        <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                          bg-rose-100 text-rose-800">{t("inbox.badge.escalation")}</span>
       )}
       {badges.followup_due && (
-        <span className="px-2 py-0.5 rounded-full text-xs
+        <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                          bg-sky-100 text-sky-800">{t("inbox.badge.followup")}</span>
       )}
       {badges.outcome_missing && (
-        <span className="px-2 py-0.5 rounded-full text-xs
+        <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                          bg-amber-100 text-amber-900">{t("inbox.badge.outcomeMissing")}</span>
       )}
     </>
@@ -68,8 +68,8 @@ export default function Inbox() {
     <div className="max-w-5xl mx-auto p-6">
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-lg font-semibold">{t("inbox.title")}</h2>
-        <Link to="/capture" className="bg-indigo-600 text-white px-3 py-1.5
-                                       rounded-lg text-sm font-medium">
+        <Link to="/capture" className="bg-slate-900 hover:bg-slate-800 text-white px-3.5 py-1.5
+                                       rounded-lg text-sm font-medium transition-colors">
           {t("inbox.capture")}
         </Link>
       </div>
@@ -106,9 +106,9 @@ export default function Inbox() {
                 }}
                 className="border-t hover:bg-slate-50 cursor-pointer"
               >
-                <td className="px-4 py-2">
+                <td className="px-4 py-2 whitespace-nowrap">
                   <span
-                    className={`px-2 py-0.5 rounded-full text-xs font-medium
+                    className={`inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs font-medium
                       ${STATUS_COLOR[r.status] ?? "bg-slate-100 text-slate-700"}`}
                   >
                     {statusLabel(r.status)}
@@ -128,42 +128,44 @@ export default function Inbox() {
                     </div>
                   )}
                 </td>
-                <td className="px-4 py-2 text-slate-500">
+                <td className="px-4 py-2 text-slate-500 whitespace-nowrap">
                   {fmt.dateTime(r.created_at)}
                 </td>
-                <td className="px-4 py-2 space-x-1">
+                <td className="px-4 py-2">
+                  <div className="flex flex-wrap items-center gap-1">
                   <IntakeBadges row={r} />
                   {r.badges.stale_messages && (
-                    <span className="px-2 py-0.5 rounded-full text-xs
+                    <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                                      bg-violet-100 text-violet-800">
                       {t("inbox.badge.newMessage")}
                     </span>
                   )}
                   {r.badges.reply_after_send && (
-                    <span className="px-2 py-0.5 rounded-full text-xs
+                    <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                                      bg-sky-100 text-sky-800">
                       {t("inbox.badge.replyAfterSend")}
                     </span>
                   )}
                   {r.badges.duplicate_suspect && (
-                    <span className="px-2 py-0.5 rounded-full text-xs
+                    <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                                      bg-orange-100 text-orange-800">
                       {t("inbox.badge.duplicate")}
                     </span>
                   )}
                   {r.badges.alerts > 0 && (
-                    <span className="px-2 py-0.5 rounded-full text-xs
+                    <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                                      bg-rose-100 text-rose-800">
                       {t("inbox.badge.alerts", { n: r.badges.alerts })}
                     </span>
                   )}
                   {r.badges.unpriced > 0 && (
-                    <span className="px-2 py-0.5 rounded-full text-xs
+                    <span className="inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs
                                      bg-slate-200 text-slate-700">
                       {t("inbox.badge.unpriced", { n: r.badges.unpriced })}
                     </span>
                   )}
                   <FollowupBadgeChips badges={r.badges as FollowupBadges} />
+                  </div>
                 </td>
                 <td className="px-4 py-2 text-right tabular-nums">
                   {r.quote_total != null ? fmt.money(r.quote_total) : "—"}

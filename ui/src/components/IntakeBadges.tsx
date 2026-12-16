@@ -4,7 +4,7 @@ import { InquiryRow } from "../api";
 import { t, tp } from "../i18n";
 import { InquiryIntake, languageLabel } from "./intakeApi";
 
-const pill = "px-2 py-0.5 rounded-full text-xs";
+const pill = "inline-block whitespace-nowrap px-2 py-0.5 rounded-full text-xs";
 
 export default function IntakeBadges({
   row,

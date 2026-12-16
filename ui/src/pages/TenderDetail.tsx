@@ -170,17 +170,23 @@ export default function TenderDetail() {
 
       {actions.length > 0 && (
         <div className="flex gap-3 items-center">
-          {actions.map(([decision, label]) => (
-            <button
-              key={decision}
-              disabled={busy}
-              onClick={() => decide(decision)}
-              className="px-4 py-2 rounded bg-slate-900 text-white
-                         disabled:opacity-50"
-            >
-              {label}
-            </button>
-          ))}
+          {actions.map(([decision, label]) => {
+            const isSecondary = decision === "pass" || decision === "close";
+            return (
+              <button
+                key={decision}
+                disabled={busy}
+                onClick={() => decide(decision)}
+                className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors disabled:opacity-50 ${
+                  isSecondary
+                    ? "bg-white hover:bg-slate-50 text-slate-700 border border-slate-300"
+                    : "bg-slate-900 hover:bg-slate-800 text-white"
+                }`}
+              >
+                {label}
+              </button>
+            );
+          })}
           {error && <span className="text-red-600 text-sm">{error}</span>}
         </div>
       )}

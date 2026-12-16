@@ -52,25 +52,44 @@ export default function App() {
       {email && (
         <header className="bg-slate-900 text-white px-6 py-3 flex
                            items-center justify-between">
-          <NavLink to="/" end data-testid="nav-inbox" className="font-semibold">
+          <NavLink
+            to="/"
+            end
+            data-testid="nav-inbox"
+            className={({ isActive }) =>
+              `font-semibold px-2.5 py-1 rounded-md transition-colors ${
+                isActive ? "bg-slate-800 text-white" : "text-slate-100 hover:bg-slate-800/60"
+              }`
+            }
+          >
             {t("app.nav.inbox")}
           </NavLink>
-          <nav className="flex items-center gap-4 text-sm">
-            <NavLink to="/tenders" data-testid="nav-tenders" className="underline">
-              {t("app.nav.tenders")}
-            </NavLink>
-            <NavLink to="/nachweise" data-testid="nav-nachweise" className="underline">
-              {t("app.nav.evidence")}
-            </NavLink>
-            <NavLink to="/kpis" data-testid="nav-kpis" className="underline">
-              {t("app.nav.kpis")}
-            </NavLink>
-            <NavLink to="/postausgang" data-testid="nav-outbox" className="underline">
-              {t("app.nav.outbox")}
-            </NavLink>
-            <span className="text-slate-300">{email}</span>
+          <nav className="flex items-center gap-1.5 text-sm">
+            {[
+              { to: "/tenders", testId: "nav-tenders", label: t("app.nav.tenders") },
+              { to: "/nachweise", testId: "nav-nachweise", label: t("app.nav.evidence") },
+              { to: "/kpis", testId: "nav-kpis", label: t("app.nav.kpis") },
+              { to: "/postausgang", testId: "nav-outbox", label: t("app.nav.outbox") },
+            ].map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                data-testid={item.testId}
+                className={({ isActive }) =>
+                  `px-2.5 py-1 rounded-md transition-colors ${
+                    isActive
+                      ? "bg-slate-800 text-white font-medium"
+                      : "text-slate-300 hover:text-white hover:bg-slate-800/60"
+                  }`
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
+            <span className="mx-2 h-4 w-px bg-slate-700" aria-hidden="true" />
+            <span className="text-slate-400 text-xs">{email}</span>
             <button
-              className="underline"
+              className="px-2 py-1 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors"
               onClick={async () => {
                 await api.logout();
                 setEmail(null);
