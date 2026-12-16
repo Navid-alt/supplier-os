@@ -1,0 +1,13 @@
+{
+ "name": "lost_mitbewerber",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappen DN 200",
+ "attachments": [],
+ "body": "Sehr geehrter Herr Novak,\n\nvielen Dank für Ihr Angebot. Der Auftrag geht diesmal an einen Mitbewerber, der uns kürzere Lieferzeiten zusagen konnte.\n\nMit freundlichen Grüßen\nE. Lechner",
+ "label": "lost",
+ "evidence_any": [
+  "Auftrag geht diesmal an einen Mitbewerber"
+ ],
+ "trap": false,
+ "note": ""
+}

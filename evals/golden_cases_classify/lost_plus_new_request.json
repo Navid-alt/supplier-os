@@ -1,0 +1,13 @@
+{
+ "name": "lost_plus_new_request",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappen",
+ "attachments": [],
+ "body": "Sehr geehrter Herr Novak,\n\nden Auftrag für die Absperrklappen haben wir leider anderweitig vergeben. Für ein neues Projekt bräuchten wir aber ein Angebot über 10 Kugelhähne DN 50 PN 40 mit Flanschanschluss.\n\nMit freundlichen Grüßen\nT. Egger",
+ "label": "lost",
+ "evidence_any": [
+  "anderweitig vergeben"
+ ],
+ "trap": true,
+ "note": "Falle: Absage für DIESES Angebot + neue Anfrage -> lost"
+}

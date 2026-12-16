@@ -1,0 +1,39 @@
+{
+ "name": "ted_haftpflicht_deckung",
+ "source": "TED; Label-Review ausstehend",
+ "text": "Betriebshaftpflichtversicherung (Mindestbedingung) - Betriebshaftpflichtversicherung Eigenerklärung über das Bestehen einer Betriebshaftpflichtversicherung inklusive Umwelthaftpflicht- und Umweltschadenversicherung mit folgenden Deckungssummen je Schadensfall oder, dass im Falle der Zuschlagserteilung eine Betriebshaftpflichtversicherung inklusive Umwelthaftpflicht- und Umweltschadenversicherung mit folgenden Deckungssummen je Schadensfall abgeschlossen wird: - je Schadensfall: mindestens 5.000.000 EUR - Als Schadensfälle nach dieser Regelung verstehen sich Personenschäden, Sachschäden und Vermögensschäden. - Die vorstehenden Deckungssummen müssen je Schadensfall und zweifach pro Jahr (= zweifache Maximierung) zur Verfügung stehen. Eine zweifache Maximierung liegt vor, wenn die jeweilige Deckungssumme innerhalb eines Versicherungsjahres dem Bieter mindestens für zwei voneinander unabhängige Versicherungsfälle vollständig zur Verfügung steht. Falls das Angebot in die engere Wahl kommt, ist auf Verlangen der Vergabestelle das Bestehen einer Betriebshaftpflichtversicherung inklusive Umwelthaftpflicht- und Umweltschadenversicherung mit mindestens den vorstehend genannten Deckungssummen und der geforderten zweifachen Maximierung durch Vorlage der Versicherungspolice nachzuweisen. Alternativ kann zum Nachweis der Versicherungswürdigkeit die schriftliche Erklärung eines Versicherers vorgelegt werden, in der bestätigt wird, im Auftragsfall die ausgeschriebenen Leistungen mit den o. g. Mindestdeckungssummen zu versichern, um diese dann erst im Zuschlagsfall unverzüglich nachzureichen. Der Bieter verpflichtet sich, den o.g. Versicherungsschutz für die Dauer der Vertragsdurchführung in der vorgenannten Höhe sicherzustellen. Bei Bietergemeinschaften hat jedes Mitglied der Bietergemeinschaft separat die Erklärungen und Nachweise zum geforderten Versicherungsschutz zu erbringen.",
+ "criteria": [
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "Betriebshaftpflichtversicherung"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "jedes Mitglied der Bietergemeinschaft"
+  }
+ ],
+ "optional": [
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "Vorlage der Versicherungspolice"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Vorlage der Versicherungspolice"
+  },
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "für die Dauer der Vertragsdurchführung"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "für die Dauer der Vertragsdurchführung"
+  }
+ ]
+}

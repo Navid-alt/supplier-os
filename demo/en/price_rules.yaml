@@ -1,0 +1,73 @@
+# DEMO — price rules of the fictional Alpenarmatur Handels GmbH (DEMO),
+# English edition: the same customers, values and precedence as
+# demo/preisregeln.yaml, only the rule names are English (they appear in
+# the applied-rules notes of every priced line). Loaded by the demo reset
+# with the real rule loader (scripts.import_price_rules: validate,
+# version, never overwrite).
+# Precedence: article > discount group > product family > all articles.
+rules:
+  - name: Standard discount Wasserverband Sonnleiten
+    customer: "30101"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Standard discount Kessler
+    customer: "30102"
+    type: discount
+    scope: all
+    discount_pct: 8
+
+  - name: Standard discount Moser
+    customer: "30104"
+    type: discount
+    scope: all
+    discount_pct: 12
+
+  # Brunner: stainless steel butterfly valves (discount group AKE) at
+  # 20 % — REPLACES the 10 % standard discount, is not deducted on top
+  - name: Standard discount Brunner
+    customer: "30105"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Discount group AKE Brunner
+    customer: "30105"
+    type: discount
+    scope: rabattgruppe
+    rabattgruppe: "AKE"
+    discount_pct: 20
+
+  # raised from 8 % (price_rules_history.yaml) to 12 %: a new version
+  - name: Standard discount Steiner
+    customer: "30106"
+    type: discount
+    scope: all
+    discount_pct: 12
+
+  - name: Standard discount Hofer
+    customer: "30107"
+    type: discount
+    scope: all
+    discount_pct: 5
+
+  - name: Standard discount Leitner
+    customer: "30108"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Standard discount Wagner
+    customer: "30111"
+    type: discount
+    scope: all
+    discount_pct: 8
+
+  # margin floor for stainless steel butterfly valves above the default
+  # (15 %): checks only, never changes a price — a human approves
+  - name: Margin floor stainless steel butterfly valves
+    type: floor_margin
+    scope: rabattgruppe
+    rabattgruppe: "AKE"
+    floor_pct: 24

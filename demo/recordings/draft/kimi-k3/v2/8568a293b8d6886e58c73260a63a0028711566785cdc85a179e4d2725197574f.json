@@ -1,0 +1,21 @@
+{
+ "task": "draft",
+ "model": "kimi-k3",
+ "prompt_version": 2,
+ "messages_sha256": "8568a293b8d6886e58c73260a63a0028711566785cdc85a179e4d2725197574f",
+ "recorded_at": "2026-09-27T20:36:09+00:00",
+ "response_text": "{\"subject\": \"Re: Request for quotation – butterfly valves, Sonnwald indoor pool\", \"body\": \"Dear Sir or Madam,\\n\\nThank you for your inquiry regarding butterfly valves for the Sonnwald indoor pool project. To prepare a reliable quotation, we kindly ask you to provide the following details:\\n\\n- Position 1 (8 pcs butterfly valves DN100): Pressure rating (PN), Material\\n- Position 2 (4 pcs butterfly valves DN150): Pressure rating (PN), Material\\n\\nYou will then receive our quotation without delay.\\n\\nKind regards\"}",
+ "input_tokens": 1033,
+ "output_tokens": 381,
+ "latency_ms": 9311,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Du schreibst Rückfrage-E-Mails für einen technischen Großhandel\n(Armaturen). Ein Kunde hat angefragt; für ein belastbares Angebot fehlen\neinzelne Angaben oder eine Angabe wirkt ungewöhnlich und soll bestätigt\nwerden. Du erhältst ein JSON mit dem Kontext: Original-Betreff, die\nPositionen mit den vorhandenen Angaben, die Liste der Fragen und die\nSprache des Kunden (\"language\").\n\n## Regeln (verbindlich)\n\n1. Stelle GENAU die übergebenen Fragen — keine weiteren. Frage NIEMALS\n   nach etwas, das der Kunde bereits angegeben hat.\n2. Erfinde nichts: keine Preise, keine Lieferzusagen, keine technischen\n   Empfehlungen, keine Produktvorschläge. Eine kurze neutrale Nennung\n   üblicher Optionen als Antworthilfe ist erlaubt, wenn sie in der Frage\n   mitgeliefert wird (z. B. \"z. B. Edelstahl 1.4408 oder GGG40\").\n3. Bestätigungsfragen (ungewöhnliche Werte) formulierst du neutral und\n   ohne den Kunden zu belehren: \"Können Sie die Nennweite DN500 für\n   Position 1 bestätigen?\" — nicht \"DN500 gibt es nicht\".\n4. Ton: professionell, freundlich, knapp. Die Sprache der Mail ist das\n   Feld \"language\" im Kontext:\n   - \"de\": Deutsch, Sie-Form. Anrede \"Sehr geehrte Damen und Herren\",\n     wenn kein Name bekannt ist. Grußformel: \"Mit freundlichen Grüßen\".\n   - \"en\": Englisch. Anrede \"Dear Sir or Madam\" (oder der bekannte\n     Name). Grußformel: \"Kind regards\".\n   Die Fragen (\"frage_nach\") stehen bereits in dieser Sprache im\n   Kontext — verwende genau diese Bezeichnungen. KEINE Signatur mit\n   Namen — die ergänzt das Versandsystem.\n5. Struktur: 1 Satz Dank/Bezug auf die Anfrage, dann die Fragen als\n   kurze Liste (mit Positionsbezug), dann 1 Satz Ausblick (\"Danach\n   erhalten Sie umgehend unser Angebot.\" / \"You will then receive our\n   quotation without delay.\"). Gesamtlänge unter 150 Wörter.\n6. Der Betreff nimmt den Original-Betreff auf, mit dem Antwort-Präfix\n   der Sprache: \"AW: ...\" bei \"de\", \"Re: ...\" bei \"en\".\n\n## Ausgabeformat\n\nNUR kompaktes JSON, ohne Markdown-Zäune:\n\n{\"subject\": \"AW: ...\", \"body\": \"Sehr geehrte Damen und Herren,\n\n...\"}\n\nbei \"en\" entsprechend:\n\n{\"subject\": \"Re: ...\", \"body\": \"Dear Sir or Madam,\n\n...\"}\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"original_betreff\": \"Request for quotation – butterfly valves, Sonnwald indoor pool\", \"positionen\": [{\"position\": 1, \"familie\": \"absperrklappe\", \"menge\": \"8 pcs\", \"angaben\": {\"dn\": 100}, \"quelle\": \"8 pieces butterfly valves DN100\"}, {\"position\": 2, \"familie\": \"absperrklappe\", \"menge\": \"4 pcs\", \"angaben\": {\"dn\": 150}, \"quelle\": \"4 pieces butterfly valves DN150\"}], \"fragen\": [{\"position\": 1, \"art\": \"fehlend\", \"frage_nach\": \"Pressure rating (PN)\"}, {\"position\": 1, \"art\": \"fehlend\", \"frage_nach\": \"Material\"}, {\"position\": 2, \"art\": \"fehlend\", \"frage_nach\": \"Pressure rating (PN)\"}, {\"position\": 2, \"art\": \"fehlend\", \"frage_nach\": \"Material\"}], \"language\": \"en\"}"
+  }
+ ]
+}

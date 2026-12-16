@@ -1,0 +1,29 @@
+{
+ "name": "ted_armaturen_referenz",
+ "source": "TED (Wiederverwendung gestattet, Beschluss 2011/833/EU); Label-Review ausstehend",
+ "text": "Referenzauftrag: Armaturengruppen (Mindestbedingung) Beschreibung: Der Bieter hat zum Nachweis seiner technischen und beruflichen Leistungsfähigkeit mindestens ein geeignetes Referenzprojekt zu benennen. Als Referenzprojekt wird ein Projekt anerkannt, bei dem der Bieter mindestens eine komplette Armaturengruppe für eine Gashochdruckleitung (Erdgas oder Wasserstoff) gefertigt und geliefert hat und bei dem sämtliche nachstehenden Mindestbedingungen erfüllt sind: - Leistungsgegenstand: Fertigung und Lieferung von kompletten Armaturengruppen für eine Gashochdruckleitung (Erdgas oder Wasserstoff). - Anwendungsbereich: Im Anwendungsbereich des DVGW-Regelwerks oder der Druckgeräterichtlinie - Technische Mindestanforderung:  Mindestens eine Armaturengruppe mit einem Nenndruck ? PN 16 und einer Nennweite ? DN 300. - Zeitliche Anforderung:  Abschluss des Referenzprojekts (maßgeblich ist das Datum der werkvertraglichen Abnahme) innerhalb des Zeitraums 01.01.2021 bis zum Ablauf der Angebotsfrist. Zu dem Referenzprojekt sind mindestens folgende Angaben einzureichen: - Name des Referenzprojekts - Auftraggeber - Leistungszeitraum und Datum der werkvertraglichen Abnahme - Kurzbeschreibung der erbrachten Leistungen - Technische Kenndaten der Armaturengruppe (DN, PN, Medium) - Ansprechpartner beim Auftraggeber Der Nachweis erfolgt durch Eigenerklärung und auf die Mindestbedingungen bezogenen Angaben zum Referenzauftrag.",
+ "criteria": [
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "mindestens ein geeignetes Referenzprojekt"
+  }
+ ],
+ "optional": [
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Der Nachweis erfolgt durch Eigenerklärung"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "folgende Angaben einzureichen"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "folgende Angaben einzureichen"
+  }
+ ]
+}

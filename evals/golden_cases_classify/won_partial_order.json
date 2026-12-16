@@ -1,0 +1,14 @@
+{
+ "name": "won_partial_order",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Ihr Angebot",
+ "attachments": [],
+ "body": "Guten Morgen,\n\nwir nehmen die Positionen 1 und 3 wie angeboten. Position 2 benötigen wir nicht mehr, die wurde intern umgeplant.\n\nBitte liefern Sie an unser Lager in Wels.\n\nMfG\nKarin Leitner",
+ "label": "won",
+ "evidence_any": [
+  "wir nehmen die Positionen 1 und 3",
+  "Bitte liefern Sie an unser Lager"
+ ],
+ "trap": false,
+ "note": "Teilbestellung ist won (Vorrang-Regel 1)"
+}

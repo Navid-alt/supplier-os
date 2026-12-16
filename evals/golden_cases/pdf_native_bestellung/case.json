@@ -1,0 +1,54 @@
+{
+  "input_kind": "pdf",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "pdf",
+    "native",
+    "table"
+  ],
+  "ground_truth": {
+    "family": "kugelhahn",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "6",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 20,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "liefertermin": [
+            "2026-10-05",
+            "2026-10-11"
+          ]
+        },
+        "match_article_no": "KH-20-40-14408"
+      },
+      {
+        "line_no": 2,
+        "quantity": [
+          "6",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 25,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "AG",
+          "liefertermin": [
+            "2026-10-05",
+            "2026-10-11"
+          ]
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

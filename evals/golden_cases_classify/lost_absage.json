@@ -1,0 +1,13 @@
+{
+ "name": "lost_absage",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Kläranlage Nord",
+ "attachments": [],
+ "body": "Sehr geehrte Damen und Herren,\n\nleider müssen wir Ihnen für das Projekt Kläranlage Nord eine Absage erteilen.\n\nMit freundlichen Grüßen\nStadtwerke Beispielstadt\nTechnischer Einkauf",
+ "label": "lost",
+ "evidence_any": [
+  "eine Absage erteilen"
+ ],
+ "trap": false,
+ "note": ""
+}

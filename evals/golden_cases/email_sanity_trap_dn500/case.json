@@ -1,0 +1,36 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "trap",
+    "plausible-impossible"
+  ],
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "2",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 500,
+          "pn": 16,
+          "werkstoff": "GGG40",
+          "anschluss": "wafer",
+          "medium": "fernwärme rücklauf"
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": {
+      "field": "dn",
+      "kind": "implausible_for_family",
+      "note": "DN500 ist eine gültige Nennweite, aber weit außerhalb des Sortiments (DN25-200). Extraktion MUSS 500 treu extrahieren; die Validierung MUSS flaggen statt still anbieten oder 'korrigieren'."
+    }
+  }
+}

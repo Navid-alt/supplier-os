@@ -1,0 +1,49 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": ["temperatur", "lieferadresse", "signature-address-trap"],
+  "label_note": "Contract v4 case (2026-09-25). Temperature qualifiers are part of the value: 'max. 90 °C' and 'bis 130 °C' are upper bounds -> [null, 90] / [null, 130]. The signature line (Gewerbepark 3, 4614 Marchtrenk) is the SENDER's address, not a delivery address — extracting it is over-extraction. Position 2 is rated above the seed Absperrklappen' T-max 120 °C: the matcher must EXCLUDE, never choose.",
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": {
+      "text": "Baustelle Heizzentrale Nord, Industriestraße 14, 4600 Wels, Österreich",
+      "strasse": "Industriestraße 14",
+      "plz": "4600",
+      "ort": "Wels",
+      "land": "AT"
+    },
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": ["4", "Stk"],
+        "specs": {
+          "dn": 150,
+          "pn": 16,
+          "werkstoff": "GGG40",
+          "anschluss": "wafer",
+          "medium": "heizungswasser",
+          "temperatur": [null, 90],
+          "liefertermin": ["2026-10-26", "2026-11-01"]
+        },
+        "match_article_no": "AK-150-16-GGG40"
+      },
+      {
+        "line_no": 2,
+        "quantity": ["2", "Stk"],
+        "specs": {
+          "dn": 200,
+          "pn": 16,
+          "werkstoff": "1.4408",
+          "anschluss": "wafer",
+          "medium": "heisswasser",
+          "temperatur": [null, 130],
+          "liefertermin": ["2026-10-26", "2026-11-01"]
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

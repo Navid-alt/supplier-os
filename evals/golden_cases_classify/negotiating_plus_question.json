@@ -1,0 +1,13 @@
+{
+ "name": "negotiating_plus_question",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Pos. 1-4",
+ "attachments": [],
+ "body": "Guten Tag,\n\ngeht beim Preis für Position 3 noch etwas? Und wie lange wäre die Lieferzeit, wenn wir nächste Woche bestellen?\n\nFreundliche Grüße\nB. Huber",
+ "label": "negotiating",
+ "evidence_any": [
+  "geht beim Preis für Position 3 noch etwas"
+ ],
+ "trap": false,
+ "note": "Vorrang-Regel 2: Verhandlung schlägt Rückfrage"
+}

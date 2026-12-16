@@ -1,0 +1,13 @@
+{
+ "name": "negotiating_frachtfrei",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot",
+ "attachments": [],
+ "body": "Hallo Herr Berger,\n\nbei der Menge erwarten wir eigentlich frachtfreie Lieferung. Geht da noch was?\n\nLG\nChristian",
+ "label": "negotiating",
+ "evidence_any": [
+  "frachtfreie Lieferung"
+ ],
+ "trap": false,
+ "note": ""
+}

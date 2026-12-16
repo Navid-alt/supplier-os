@@ -1,0 +1,13 @@
+{
+ "name": "won_auftrag_erteilt",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Nr. 2026-311",
+ "attachments": [],
+ "body": "Sehr geehrter Herr Novak,\n\nnach Rücksprache mit der Bauleitung erhalten Sie den Auftrag für die Lieferung der Absperrklappen. Die Rechnungsanschrift bleibt unverändert.\n\nBeste Grüße\nJ. Wimmer",
+ "label": "won",
+ "evidence_any": [
+  "erhalten Sie den Auftrag"
+ ],
+ "trap": false,
+ "note": ""
+}

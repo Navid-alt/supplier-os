@@ -1,0 +1,44 @@
+{
+ "name": "at_eignungsnachweise",
+ "source": "synthetisch (AT-Stil, BVergG); Label-Review ausstehend",
+ "text": "Eignungsnachweise: Der Bieter hat seine Befugnis zur Ausübung des Handelsgewerbes durch Firmenbuchauszug bzw. GISA-Auszug nachzuweisen. Zum Nachweis der beruflichen Zuverlässigkeit sind eine Strafregisterbescheinigung der geschäftsführenden Organe sowie eine Rückstandsbescheinigung der Sozialversicherung gemäß § 229a ASVG, jeweils nicht älter als drei Monate, vorzulegen. Das Angebot ist über die Plattform elektronisch einzureichen und mit einer qualifizierten elektronischen Signatur zu versehen.",
+ "criteria": [
+  {
+   "family": "eignung-befugt",
+   "binds": "bidder",
+   "must_quote": "Befugnis"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "Strafregisterbescheinigung"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "qualifizierten elektronischen Signatur"
+  }
+ ],
+ "optional": [
+  {
+   "family": "eignung-befugt",
+   "binds": "bidder",
+   "must_quote": "Strafregisterbescheinigung"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "Rückstandsbescheinigung"
+  },
+  {
+   "family": "eignung-befugt",
+   "binds": "bidder",
+   "must_quote": "Rückstandsbescheinigung"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "elektronisch einzureichen"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "gap"
+  ],
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "12",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 65,
+          "pn": 16,
+          "medium": "heizungswasser"
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [
+      {
+        "line_no": 1,
+        "field": "werkstoff"
+      }
+    ],
+    "trap": null
+  }
+}

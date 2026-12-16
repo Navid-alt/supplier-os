@@ -1,0 +1,13 @@
+{
+ "name": "question_lieferzeit",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappe DN 150",
+ "attachments": [],
+ "body": "Hallo,\n\nwie lange ist aktuell die Lieferzeit für Position 1 (Absperrklappe DN 150)? Wir müssten spätestens Mitte Oktober montieren.\n\nGrüße\nA. Fuchs",
+ "label": "question",
+ "evidence_any": [
+  "wie lange ist aktuell die Lieferzeit"
+ ],
+ "trap": false,
+ "note": ""
+}

@@ -1,0 +1,70 @@
+# DEMO — Preisregeln der fiktiven Alpenarmatur Handels GmbH (DEMO).
+# Eingespielt vom Demo-Reset mit dem echten Regel-Loader
+# (scripts.import_price_rules: validieren, versionieren, nie überschreiben).
+# Vorrang: Artikel > Rabattgruppe > Produktfamilie > alle Artikel.
+rules:
+  - name: Stammrabatt Wasserverband Sonnleiten
+    customer: "30101"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Stammrabatt Kessler
+    customer: "30102"
+    type: discount
+    scope: all
+    discount_pct: 8
+
+  - name: Stammrabatt Moser
+    customer: "30104"
+    type: discount
+    scope: all
+    discount_pct: 12
+
+  # Brunner: Edelstahl-Klappen (Rabattgruppe AKE) mit 20 % — ERSETZT den
+  # Stammrabatt von 10 %, wird nicht zusätzlich abgezogen
+  - name: Stammrabatt Brunner
+    customer: "30105"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Rabattgruppe AKE Brunner
+    customer: "30105"
+    type: discount
+    scope: rabattgruppe
+    rabattgruppe: "AKE"
+    discount_pct: 20
+
+  # angehoben von 8 % (preisregeln_historie.yaml) auf 12 %: neue Version
+  - name: Stammrabatt Steiner
+    customer: "30106"
+    type: discount
+    scope: all
+    discount_pct: 12
+
+  - name: Stammrabatt Hofer
+    customer: "30107"
+    type: discount
+    scope: all
+    discount_pct: 5
+
+  - name: Stammrabatt Leitner
+    customer: "30108"
+    type: discount
+    scope: all
+    discount_pct: 10
+
+  - name: Stammrabatt Wagner
+    customer: "30111"
+    type: discount
+    scope: all
+    discount_pct: 8
+
+  # Mindestmarge für Edelstahl-Klappen über dem Standard (15 %): prüft
+  # nur, ändert nie einen Preis — die Freigabe entscheidet ein Mensch
+  - name: Mindestmarge Edelstahl-Klappen
+    type: floor_margin
+    scope: rabattgruppe
+    rabattgruppe: "AKE"
+    floor_pct: 24

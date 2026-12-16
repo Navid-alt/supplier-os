@@ -1,0 +1,14 @@
+{
+ "name": "negotiating_mitbewerber_preis",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappen",
+ "attachments": [],
+ "body": "Hallo,\n\nein Mitbewerber bietet uns die gleichen Absperrklappen um 8 % günstiger an. Können Sie da preislich mitgehen? Wir würden gern bei Ihnen bleiben.\n\nGruß\nF. Moser",
+ "label": "negotiating",
+ "evidence_any": [
+  "preislich mitgehen",
+  "um 8 % günstiger"
+ ],
+ "trap": true,
+ "note": "Falle: Mitbewerber erwähnt, aber keine Absage -> Verhandlung"
+}

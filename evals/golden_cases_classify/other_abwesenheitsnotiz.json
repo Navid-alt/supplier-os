@@ -1,0 +1,14 @@
+{
+ "name": "other_abwesenheitsnotiz",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "Abwesenheitsnotiz: AW: Ihre Anfrage",
+ "attachments": [],
+ "body": "Vielen Dank für Ihre Nachricht. Ich bin bis einschließlich 06.10.2026 nicht im Büro und habe keinen Zugriff auf meine E-Mails. In dringenden Fällen wenden Sie sich bitte an einkauf@kunde.example.\n\nMit freundlichen Grüßen\nSabine Hofer",
+ "label": "other",
+ "evidence_any": [
+  "nicht im Büro",
+  "Abwesenheitsnotiz"
+ ],
+ "trap": true,
+ "note": "Abwesenheitsnotiz ohne Auto-Submitted-Header"
+}

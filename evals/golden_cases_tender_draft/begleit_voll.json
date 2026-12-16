@@ -1,0 +1,23 @@
+{
+ "name": "begleit_voll",
+ "note": "Vollstaendiger Kontext — Standardfall; Ton-Review ausstehend",
+ "context": {
+  "verfahren": "Lieferung von Absperrklappen und Schiebern für das Wasserwerk Nord",
+  "aktenzeichen": "VgV-2026-0815",
+  "auftraggeber": "Stadtwerke Musterstadt GmbH",
+  "frist": "2026-09-15",
+  "bindefrist": "2026-11-30",
+  "firma": "Ventil & Partner Handels GmbH",
+  "positionen": {
+   "anzahl": 62,
+   "bepreist": 41
+  },
+  "anlagen": [
+   "Preisblatt (X84 + Excel)",
+   "Eigenerklärung §§ 123, 124 GWB",
+   "Erklärung § 19 Abs. 3 MiLoG",
+   "ISO-9001-Zertifikat",
+   "Handelsregisterauszug"
+  ]
+ }
+}

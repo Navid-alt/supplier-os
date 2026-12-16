@@ -1,0 +1,13 @@
+{
+ "name": "won_mixed_with_question",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappen",
+ "attachments": [],
+ "body": "Hallo Frau Steiner,\n\nwir bestellen wie angeboten. Kurze Frage noch: können Sie die Ware direkt an die Baustelle in Graz-Puntigam liefern oder nur an unser Lager?\n\nDanke und Gruß\nPeter Koller",
+ "label": "won",
+ "evidence_any": [
+  "wir bestellen wie angeboten"
+ ],
+ "trap": true,
+ "note": "Falle: Bestellung + Rückfrage -> bedingungslose Bestellung geht vor"
+}

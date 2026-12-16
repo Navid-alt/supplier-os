@@ -1,0 +1,14 @@
+{
+ "name": "lost_projekt_gestrichen",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Armaturen BV Mühlweg",
+ "attachments": [],
+ "body": "Guten Tag Frau Steiner,\n\ndas Bauvorhaben wurde vom Bauherrn gestrichen, wir benötigen die angebotenen Armaturen daher nicht mehr.\n\nMit freundlichen Grüßen\nW. Schuster",
+ "label": "lost",
+ "evidence_any": [
+  "Bauvorhaben wurde vom Bauherrn gestrichen",
+  "benötigen die angebotenen Armaturen daher nicht mehr"
+ ],
+ "trap": false,
+ "note": ""
+}

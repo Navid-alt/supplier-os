@@ -1,0 +1,11 @@
+# DEMO — conditions BEFORE the adjustment (fictional), English edition.
+# The demo reset loads this file, sends the three Steiner quotes with it
+# (8 % standard discount) and then loads price_rules.yaml: the Steiner
+# standard discount is inserted as a new version (12 %) — the old one
+# stays as history, exactly like after a conditions workshop.
+rules:
+  - name: Standard discount Steiner
+    customer: "30106"
+    type: discount
+    scope: all
+    discount_pct: 8

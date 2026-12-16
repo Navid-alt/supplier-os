@@ -1,0 +1,13 @@
+{
+ "name": "won_bestellnummer_im_betreff",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "Bestellung 2026-0815 zu Ihrem Angebot vom 17.09.",
+ "attachments": [],
+ "body": "Siehe Betreff. Bitte Liefertermin bestätigen.\n\nGruß\nR. Fink",
+ "label": "won",
+ "evidence_any": [
+  "Bestellung 2026-0815"
+ ],
+ "trap": false,
+ "note": "Beleg steht nur im Betreff"
+}

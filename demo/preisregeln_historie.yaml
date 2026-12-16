@@ -1,0 +1,11 @@
+# DEMO — Konditionen VOR der Anpassung (fiktiv). Der Demo-Reset spielt
+# diese Datei ein, erzeugt damit die drei gesendeten Steiner-Angebote
+# (8 % Stammrabatt) und spielt danach preisregeln.yaml ein: der
+# Stammrabatt Steiner wird als neue Version (12 %) eingefügt — die
+# alte bleibt als Historie erhalten, genau wie beim Konditions-Workshop.
+rules:
+  - name: Stammrabatt Steiner
+    customer: "30106"
+    type: discount
+    scope: all
+    discount_pct: 8

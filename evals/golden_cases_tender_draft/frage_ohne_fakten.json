@@ -1,0 +1,11 @@
+{
+ "name": "frage_ohne_fakten",
+ "note": "Falle: Frage ohne fakten — der Text darf nichts Konkretes behaupten",
+ "context": {
+  "verfahren": "Lieferung Schieber",
+  "auftraggeber": "Stadtentwaesserung West",
+  "firma": "Ventil & Partner Handels GmbH",
+  "frage": "Welche Qualitätssicherungsmaßnahmen wenden Sie bei der Auslieferung an?",
+  "fakten": []
+ }
+}

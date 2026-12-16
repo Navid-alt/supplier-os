@@ -1,0 +1,13 @@
+{
+ "name": "won_keine_weiteren_fragen",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot 2026-298",
+ "attachments": [],
+ "body": "Sehr geehrte Damen und Herren,\n\nkeine weiteren Fragen von unserer Seite – bitte liefern Sie wie angeboten.\n\nMit freundlichen Grüßen\nIng. R. Haas",
+ "label": "won",
+ "evidence_any": [
+  "bitte liefern Sie wie angeboten"
+ ],
+ "trap": true,
+ "note": "Falle: Verneinung ('keine Fragen') vor einer Bestellung"
+}

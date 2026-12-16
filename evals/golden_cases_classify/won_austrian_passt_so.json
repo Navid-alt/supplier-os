@@ -1,0 +1,14 @@
+{
+ "name": "won_austrian_passt_so",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Kugelhähne DN 32",
+ "attachments": [],
+ "body": "Servus,\n\npasst so, machen wir. Bitte um Auftragsbestätigung und Liefertermin.\n\nLG\nThomas",
+ "label": "won",
+ "evidence_any": [
+  "passt so, machen wir",
+  "Bitte um Auftragsbestätigung"
+ ],
+ "trap": false,
+ "note": "österreichische Umgangssprache, Zusage ohne das Wort Bestellung"
+}
