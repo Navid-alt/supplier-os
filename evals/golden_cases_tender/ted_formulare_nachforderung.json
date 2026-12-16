@@ -1,0 +1,64 @@
+{
+ "name": "ted_formulare_nachforderung",
+ "source": "TED; Label-Review ausstehend",
+ "text": "Im Rahmen der Teilnahmeantragseinreichung sind sämtliche der nachfolgend genannten Nachweise, Erklärungen und Angaben (Unterlagen) beizubringen. Für die Erstellung und Einreichung des Teilnahmeantrags müssen die von der Vergabestelle zur Verfügung gestellten Formulare verwendet werden, die in der Aufforderung zum Teilnahmewettbewerb auf der angegebenen Internetplattform unentgeltlich und uneingeschränkt zur Verfügung gestellt werden.\nDie Vergabestelle behält sich vor, fehlende, formell fehlerhafte oder unvollständige Unterlagen bis zum Ablauf einer von der Vergabestelle zu bestimmenden Nachfrist nachzufordern oder aufzuklären. Die Bewerber haben jedoch keinen Anspruch auf Nachforderung/Nachreichung oder Aufklärung/Erläuterung von Unterlagen. Im Falle einer Bewerbergemeinschaft sind folgende Erklärungen (Formulare II, II, IV, V) jeweils von allen Mitgliedern der Bewerbergemeinschaft vorzulegen. Das Formular I  kann für die Bewerbergemeinschaft insgesamt vorgelegt werden. Die Vergabestelle behält sich zudem vor, zu jedem Zeitpunkt des Verfahrens erneut in die Eignungsprüfung einzutreten. Dies gilt auch bezogen auf Unterauftragnehmer. Ausländische Bieter haben gleichwertige Nachweise der für sie zuständigen Behörde/Institution ihres Heimatlandes beizubringen. Zusätzlich sind diese ins Deutsche zu übersetzen. Folgende Eigenerklärungen und Nachweise sind im Einzelnen erforderlich: Soweit zutreffend: Bewerbergemeinschaftserklärung. Hierfür ist das Formular I „Erklärung der Bewerber-/ Bietergemeinschaft“ zu verwenden. Eigenerklärung zum Nichtvorliegen von Ausschlussgründen nach §§ 123, 124 GWB. Diese Erklärungen können durch die Abgabe des den Vergabeunterlagen beigefügten Formulars II „Eigenerklärung zur Zuverlässigkeit“ erbracht werden. Erklärung zu § 19 Abs. 3 MiLoG. Hierfür ist das Formular III „Erklärung zu § 19 Abs. 3 MiLoG“ zu verwenden. Eigenerklärung zur Umsetzung von Artikel 5ki Absatz 1 der Verordnung (EU) Nr. 833/2014 in der Fassung des Art. 1 Ziff. 23 der Verordnung (EU) 2022/576. Diese Erklärung kann durch die Abgabe des den Vergabeunterlagen beigefügten Formulars IV „Erklärung zum Sanktionspaket V der EU“\nerbracht werden. Soweit erforderlich, sind separate Nachweise einzureichen.",
+ "criteria": [
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Formulare verwendet werden"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "jeweils von allen Mitgliedern der Bewerbergemeinschaft vorzulegen"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "Ausschlussgründen nach §§ 123, 124 GWB"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "§ 19 Abs. 3 MiLoG"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "Verordnung (EU) Nr. 833/2014"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "gleichwertige Nachweise"
+  }
+ ],
+ "optional": [
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "keinen Anspruch auf Nachforderung"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Nachfrist nachzufordern"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Bewerbergemeinschaftserklärung"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "Eigenerklärung zur Zuverlässigkeit"
+  },
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "ins Deutsche zu übersetzen"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "clean",
+    "multi-position"
+  ],
+  "ground_truth": {
+    "family": "kugelhahn",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "2",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 25,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "liefertermin": [
+            "2026-08-21",
+            "2026-08-31"
+          ]
+        },
+        "match_article_no": "KH-25-40-14408"
+      },
+      {
+        "line_no": 2,
+        "quantity": [
+          "4",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 32,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "liefertermin": [
+            "2026-08-21",
+            "2026-08-31"
+          ]
+        },
+        "match_article_no": "KH-32-40-14408"
+      },
+      {
+        "line_no": 3,
+        "quantity": [
+          "1",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 15,
+          "pn": 63,
+          "werkstoff": "1.4404",
+          "anschluss": "schweiss",
+          "liefertermin": [
+            "2026-08-21",
+            "2026-08-31"
+          ]
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

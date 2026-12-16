@@ -1,0 +1,11 @@
+{
+ "_comment": "Ausschreibungs-Szene der Demo: echte, auf TED veröffentlichte Bekanntmachungen (freie Weiterverwendung, Beschluss 2011/833/EU). Die eForms-XML liegt unter eforms/: fehlt die Bekanntmachung in der Datenbank (Radar nie gelaufen), wird sie daraus angelegt; hat sie noch keine eForms-XML, wird diese archiviert. Fristen laufen ab — dann zeigt der Nachweis-Check den Stand zur Frist (siehe docs/DEMO.md).",
+ "procedures": [
+  {"source": "ted", "source_notice_id": "626044-2026",
+   "rolle": "Hauptbeispiel: Nachweis-Check mit DEMO-Nachweisen (ISO 9001, Referenz, Registerauszug)"},
+  {"source": "ted", "source_notice_id": "662717-2026",
+   "rolle": "Eignungs-Hürden: Mindestumsatz, Registereintragung, Umkreis 100 km"},
+  {"source": "ted", "source_notice_id": "601586-2026",
+   "rolle": "Österreich: Kriterien stehen in den Vergabeunterlagen — ehrlich 'unbekannt'"}
+ ]
+}

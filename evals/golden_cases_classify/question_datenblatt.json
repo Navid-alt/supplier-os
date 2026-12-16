@@ -1,0 +1,13 @@
+{
+ "name": "question_datenblatt",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Ihr Angebot Kugelhähne",
+ "attachments": [],
+ "body": "Sehr geehrter Herr Berger,\n\nkönnten Sie uns bitte noch das technische Datenblatt und die Werkstoffzeugnisse zu den angebotenen Kugelhähnen schicken? Unser Planer möchte die Werkstoffe prüfen.\n\nMit freundlichen Grüßen\nD. Pichler",
+ "label": "question",
+ "evidence_any": [
+  "das technische Datenblatt"
+ ],
+ "trap": false,
+ "note": ""
+}

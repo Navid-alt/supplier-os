@@ -1,0 +1,11 @@
+{
+ "name": "begleit_sparsam",
+ "note": "Falle: kaum Kontext — nichts erfinden (keine Frist, keine Anlagen, keine Zahlen)",
+ "context": {
+  "verfahren": "Rahmenvereinbarung Armaturen",
+  "auftraggeber": "Zweckverband Wasserversorgung Ost",
+  "firma": "Ventil & Partner Handels GmbH",
+  "positionen": null,
+  "anlagen": []
+ }
+}

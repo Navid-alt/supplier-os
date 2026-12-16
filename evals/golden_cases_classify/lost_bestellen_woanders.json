@@ -1,0 +1,13 @@
+{
+ "name": "lost_bestellen_woanders",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Kugelhähne",
+ "attachments": [],
+ "body": "Hallo Herr Berger,\n\nwir konnten leider nicht länger auf Ihre Rückmeldung zur Lieferzeit warten und bestellen die Kugelhähne daher bei einem anderen Lieferanten.\n\nGruß\nO. Kern",
+ "label": "lost",
+ "evidence_any": [
+  "bei einem anderen Lieferanten"
+ ],
+ "trap": true,
+ "note": "Falle: 'bestellen' steht im Text, aber beim Mitbewerber"
+}

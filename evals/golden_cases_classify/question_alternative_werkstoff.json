@@ -1,0 +1,13 @@
+{
+ "name": "question_alternative_werkstoff",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Kugelhähne",
+ "attachments": [],
+ "body": "Hallo Herr Novak,\n\ngibt es die angebotenen Kugelhähne auch in Edelstahl 1.4408? Das Medium ist leicht aggressiv.\n\nLG Martina",
+ "label": "question",
+ "evidence_any": [
+  "gibt es die angebotenen Kugelhähne auch in Edelstahl"
+ ],
+ "trap": false,
+ "note": ""
+}

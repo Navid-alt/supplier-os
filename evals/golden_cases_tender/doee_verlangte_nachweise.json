@@ -1,0 +1,39 @@
+{
+ "name": "doee_verlangte_nachweise",
+ "source": "synthetisch (DOEE-Stil, Lizenz CC0 unbestaetigt); Label-Review ausstehend",
+ "text": "Verlangte Nachweise für die Beurteilung der Eignung: Handelsregisterauszug, nicht älter als sechs Monate. Eigenerklärung zum Nichtvorliegen von Ausschlussgründen nach §§ 123 und 124 GWB. Nachweis einer Berufs- oder Betriebshaftpflichtversicherung mit einer Deckungssumme von mindestens 1.000.000 EUR je Schadensfall. Zertifikat nach DIN EN ISO 9001 oder gleichwertiger Nachweis des Qualitätsmanagements. Präqualifizierte Unternehmen führen den Nachweis der Eignung durch den Eintrag in die Liste des Amtlichen Verzeichnisses (AVPQ).",
+ "criteria": [
+  {
+   "family": "eignung-befugt",
+   "binds": "bidder",
+   "must_quote": "Handelsregisterauszug"
+  },
+  {
+   "family": "ausschluss",
+   "binds": "bidder",
+   "must_quote": "123 und 124 GWB"
+  },
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "1.000.000 EUR"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "ISO 9001"
+  }
+ ],
+ "optional": [
+  {
+   "family": "formal",
+   "binds": "bidder",
+   "must_quote": "Präqualifizierte Unternehmen"
+  },
+  {
+   "family": "eignung-befugt",
+   "binds": "bidder",
+   "must_quote": "Präqualifizierte Unternehmen"
+  }
+ ]
+}

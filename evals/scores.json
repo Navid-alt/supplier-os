@@ -1,0 +1,167 @@
+{
+  "classify/kimi-k3/v1": {
+    "confident_wrong": 0,
+    "correct": "28/28",
+    "date": "2026-09-25T19:22:24+00:00",
+    "eval_run": "b527573d-748d-4984-8965-4f4dc43847e7",
+    "failed": 0,
+    "mode": "live",
+    "overall": 1.0,
+    "traps": "12/12"
+  },
+  "draft/kimi-k3/v1": {
+    "checks": "18/18",
+    "date": "2026-07-22T19:27:20+00:00",
+    "eval_run": "74ded81a-867d-4619-ab44-f954466b2771",
+    "overall": 1.0
+  },
+  "draft/kimi-k3/v2": {
+    "checks": "42/42",
+    "date": "2026-09-27T20:02:20+00:00",
+    "eval_run": "46ab6673-88dc-4124-9917-2b701274345a",
+    "mode": "live",
+    "overall": 1.0
+  },
+  "extract/kimi-k3/v1": {
+    "date": "2026-07-22T16:08:50+00:00",
+    "eval_run": "56a9d6fa-9ab8-477a-8bbd-97c4762cfdad",
+    "fields": {
+      "anschluss": "14/14",
+      "dn": "17/17",
+      "liefertermin": "9/10",
+      "medium": "2/3",
+      "pn": "17/17",
+      "product_family": "18/18",
+      "quantity": "18/18",
+      "references_previous": "11/12",
+      "werkstoff": "17/17"
+    },
+    "overall": 0.9762
+  },
+  "extract/kimi-k3/v2": {
+    "date": "2026-07-22T16:15:40+00:00",
+    "eval_run": "066ae75a-dfcc-40a8-9d51-8b35debed068",
+    "fields": {
+      "anschluss": "14/14",
+      "dn": "17/17",
+      "liefertermin": "10/10",
+      "medium": "2/3",
+      "pn": "17/17",
+      "product_family": "18/18",
+      "quantity": "18/18",
+      "references_previous": "12/12",
+      "werkstoff": "17/17"
+    },
+    "overall": 0.9921
+  },
+  "extract/kimi-k3/v3": {
+    "date": "2026-08-05T14:21:42+00:00",
+    "eval_run": "f2c6f793-92ff-40c7-bd69-9ff9e0517239",
+    "fields": {
+      "anschluss": "16/16",
+      "dn": "19/19",
+      "liefertermin": "10/10",
+      "medium": "3/3",
+      "pn": "19/19",
+      "product_family": "20/20",
+      "quantity": "20/20",
+      "references_previous": "13/13",
+      "werkstoff": "19/19"
+    },
+    "overall": 1.0
+  },
+  "extract/kimi-k3/v4": {
+    "date": "2026-09-25T19:07:41+00:00",
+    "eval_run": "bb4e4456-13f3-4a45-ad07-1e67ef7abe90",
+    "fields": {
+      "anschluss": "21/21",
+      "dn": "24/24",
+      "lieferadresse": "2/2",
+      "liefertermin": "12/12",
+      "medium": "6/6",
+      "pn": "24/24",
+      "product_family": "25/25",
+      "quantity": "25/25",
+      "references_previous": "15/15",
+      "temperatur": "4/4",
+      "werkstoff": "24/24"
+    },
+    "hallucinated": 0,
+    "mode": "live",
+    "overall": 1.0,
+    "positions": {
+      "hallucinated": 0,
+      "missing": 0
+    }
+  },
+  "extract/reference/v0": {
+    "date": "2026-09-25T18:32:01+00:00",
+    "eval_run": "2890b4db-9d2c-47ec-b55a-dad698e9a677",
+    "fields": {
+      "anschluss": "21/21",
+      "dn": "24/24",
+      "lieferadresse": "2/2",
+      "liefertermin": "12/12",
+      "medium": "6/6",
+      "pn": "24/24",
+      "product_family": "25/25",
+      "quantity": "25/25",
+      "references_previous": "15/15",
+      "temperatur": "4/4",
+      "werkstoff": "24/24"
+    },
+    "hallucinated": 0,
+    "mode": "self-test",
+    "overall": 1.0,
+    "positions": {
+      "hallucinated": 0,
+      "missing": 0
+    }
+  },
+  "gap_check/engine/v0": {
+    "date": "2026-09-25T18:32:11+00:00",
+    "eval_run": "5e668bdb-1139-4d3f-b455-4b32cda6044b",
+    "gap_accuracy": 1.0,
+    "mode": "live"
+  },
+  "gap_check/reference/v0": {
+    "date": "2026-07-19T10:57:32+00:00",
+    "eval_run": "7f957be2-9a7f-4c8c-a9ae-812434f0e4a3",
+    "gap_accuracy": 1.0
+  },
+  "match/engine/v0": {
+    "date": "2026-09-25T18:32:13+00:00",
+    "eval_run": "d6e2f26f-3ac7-486d-84de-637467cd2a11",
+    "false_matches": 0,
+    "mode": "live",
+    "overall": 1.0
+  },
+  "tender_draft/kimi-k3/v1": {
+    "checks": "36/36",
+    "date": "2026-09-24T18:46:09+00:00",
+    "eval_run": "e12b0fd3-d9cb-4ec5-b8a5-49e965746f1b",
+    "mode": "live",
+    "overall": 1.0
+  },
+  "tender_extract/kimi-k3/v1": {
+    "date": "2026-08-06T14:00:33+00:00",
+    "eval_run": "fe663823-5b70-4880-957c-d91193204f6c",
+    "found": "16/16",
+    "over_extracted": 21,
+    "overall": 0.4324
+  },
+  "tender_extract/kimi-k3/v2": {
+    "date": "2026-08-06T14:34:19+00:00",
+    "eval_run": "163584bb-9e63-4919-ab25-08a254653f85",
+    "found": "26/28",
+    "over_extracted": 0,
+    "overall": 0.9286
+  },
+  "tender_extract/kimi-k3/v3": {
+    "date": "2026-08-06T14:49:01+00:00",
+    "eval_run": "d008aff8-f1ec-4275-a426-73e36a8eb3b5",
+    "found": "28/28",
+    "over_extracted": 0,
+    "overall": 1.0
+  }
+}

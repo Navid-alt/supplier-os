@@ -1,0 +1,4 @@
+# demo/record_video.py only — never installed into the product image
+playwright==1.63.0
+imageio-ffmpeg==0.6.0
+tzdata==2026.4

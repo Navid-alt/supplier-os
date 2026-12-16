@@ -1,0 +1,58 @@
+{
+  "input_kind": "excel",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "excel",
+    "hostile",
+    "merged-cells",
+    "garbage-rows"
+  ],
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "20",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 50,
+          "pn": 16,
+          "werkstoff": "1.4408"
+        },
+        "match_article_no": "AK-50-16-14408"
+      },
+      {
+        "line_no": 2,
+        "quantity": [
+          "8",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 80,
+          "pn": 16,
+          "werkstoff": "1.4408"
+        },
+        "match_article_no": "AK-80-16-14408"
+      },
+      {
+        "line_no": 3,
+        "quantity": [
+          "12",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 65,
+          "pn": 10,
+          "werkstoff": "GGG40"
+        },
+        "match_article_no": "AK-65-10-GGG40"
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "task": "draft",
+ "model": "kimi-k3",
+ "prompt_version": 2,
+ "messages_sha256": "303f36177d6df7b5681f159cf5423102d7149a01484bc732b876fcff602dc0e2",
+ "recorded_at": "2026-09-27T20:05:34+00:00",
+ "response_text": "{\"subject\": \"AW: Anfrage Armaturen Übergabestation\", \"body\": \"Sehr geehrte Damen und Herren,\\n\\nvielen Dank für Ihre Anfrage zu den Kugelhähnen für Ihre Übergabestation. Für die Erstellung eines belastbaren Angebots benötigen wir noch eine Bestätigung:\\n\\n- Position 1 (3 Stk Kugelhahn PN40, Edelstahl, Innengewinde): Können Sie die Nennweite (DN) 150 bestätigen?\\n\\nDanach erhalten Sie umgehend unser Angebot.\\n\\nMit freundlichen Grüßen\"}",
+ "input_tokens": 1092,
+ "output_tokens": 257,
+ "latency_ms": 9593,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Du schreibst Rückfrage-E-Mails für einen technischen Großhandel\n(Armaturen). Ein Kunde hat angefragt; für ein belastbares Angebot fehlen\neinzelne Angaben oder eine Angabe wirkt ungewöhnlich und soll bestätigt\nwerden. Du erhältst ein JSON mit dem Kontext: Original-Betreff, die\nPositionen mit den vorhandenen Angaben, die Liste der Fragen und die\nSprache des Kunden (\"language\").\n\n## Regeln (verbindlich)\n\n1. Stelle GENAU die übergebenen Fragen — keine weiteren. Frage NIEMALS\n   nach etwas, das der Kunde bereits angegeben hat.\n2. Erfinde nichts: keine Preise, keine Lieferzusagen, keine technischen\n   Empfehlungen, keine Produktvorschläge. Eine kurze neutrale Nennung\n   üblicher Optionen als Antworthilfe ist erlaubt, wenn sie in der Frage\n   mitgeliefert wird (z. B. \"z. B. Edelstahl 1.4408 oder GGG40\").\n3. Bestätigungsfragen (ungewöhnliche Werte) formulierst du neutral und\n   ohne den Kunden zu belehren: \"Können Sie die Nennweite DN500 für\n   Position 1 bestätigen?\" — nicht \"DN500 gibt es nicht\".\n4. Ton: professionell, freundlich, knapp. Die Sprache der Mail ist das\n   Feld \"language\" im Kontext:\n   - \"de\": Deutsch, Sie-Form. Anrede \"Sehr geehrte Damen und Herren\",\n     wenn kein Name bekannt ist. Grußformel: \"Mit freundlichen Grüßen\".\n   - \"en\": Englisch. Anrede \"Dear Sir or Madam\" (oder der bekannte\n     Name). Grußformel: \"Kind regards\".\n   Die Fragen (\"frage_nach\") stehen bereits in dieser Sprache im\n   Kontext — verwende genau diese Bezeichnungen. KEINE Signatur mit\n   Namen — die ergänzt das Versandsystem.\n5. Struktur: 1 Satz Dank/Bezug auf die Anfrage, dann die Fragen als\n   kurze Liste (mit Positionsbezug), dann 1 Satz Ausblick (\"Danach\n   erhalten Sie umgehend unser Angebot.\" / \"You will then receive our\n   quotation without delay.\"). Gesamtlänge unter 150 Wörter.\n6. Der Betreff nimmt den Original-Betreff auf, mit dem Antwort-Präfix\n   der Sprache: \"AW: ...\" bei \"de\", \"Re: ...\" bei \"en\".\n\n## Ausgabeformat\n\nNUR kompaktes JSON, ohne Markdown-Zäune:\n\n{\"subject\": \"AW: ...\", \"body\": \"Sehr geehrte Damen und Herren,\n\n...\"}\n\nbei \"en\" entsprechend:\n\n{\"subject\": \"Re: ...\", \"body\": \"Dear Sir or Madam,\n\n...\"}\n"
+  },
+  {
+   "role": "user",
+   "content": "{\"original_betreff\": \"Anfrage Armaturen Übergabestation\", \"positionen\": [{\"position\": 1, \"familie\": \"kugelhahn\", \"menge\": \"3 Stk\", \"angaben\": {\"dn\": 150, \"pn\": 40, \"anschluss\": \"IG\", \"werkstoff\": [\"1.4301\", \"1.4307\", \"1.4404\", \"1.4408\"]}, \"quelle\": \"3 Stk Kugelhahn DN150 PN40, Edelstahl, Innengewinde\"}, {\"position\": 2, \"familie\": \"kugelhahn\", \"menge\": \"6 Stk\", \"angaben\": {\"dn\": 25, \"pn\": 40, \"anschluss\": \"IG\", \"werkstoff\": [\"1.4301\", \"1.4307\", \"1.4404\", \"1.4408\"]}, \"quelle\": \"6 Stk Kugelhahn DN25 PN40, Edelstahl, Innengewinde\"}], \"fragen\": [{\"position\": 1, \"art\": \"bestaetigen\", \"frage_nach\": \"Nennweite (DN)\", \"genannter_wert\": \"150\"}], \"language\": \"de\"}"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "other_pruefen_melden_mit_zitat",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Anfrage Kugelhähne",
+ "attachments": [],
+ "body": "Danke für das Angebot, wir prüfen intern und melden uns nächste Woche.\n\nGruß\nN. Wallner\n\n-----Ursprüngliche Nachricht-----\nVon: Vertrieb <vertrieb@grosshandel.example>\nGesendet: Donnerstag, 18. September 2026 14:12\nAn: n.wallner@kunde.example\nBetreff: AW: Anfrage Kugelhähne\n\nSehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Anfrage. Gerne bieten wir Ihnen an:\n\nPos. 1: 12 Stk Kugelhahn DN 25 PN 40\n        Einzelpreis 48.90 EUR — Gesamt 586.80 EUR\n\nGesamtsumme netto: 586.80 EUR\nPreise zzgl. MwSt. und Fracht. Lieferzeit nach Absprache.\n\nWir freuen uns auf Ihre Rückmeldung. Bestellungen bitte an vertrieb@grosshandel.example.\n\nMit freundlichen Grüßen\nIhr Vertriebsteam",
+ "label": "other",
+ "evidence_any": [
+  "wir prüfen intern und melden uns"
+ ],
+ "trap": true,
+ "note": "Falle: zitierte Angebotsmail ('Bestellungen bitte an') wird abgeschnitten"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "other_vorerst_nicht",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Kugelhähne DN 80",
+ "attachments": [],
+ "body": "Hallo Herr Berger,\n\nwir bestellen vorerst nicht – das Budget für das Projekt ist noch nicht freigegeben. Wir melden uns, sobald wir grünes Licht haben.\n\nViele Grüße\nL. Bauer",
+ "label": "other",
+ "evidence_any": [
+  "bestellen vorerst nicht",
+  "noch nicht freigegeben"
+ ],
+ "trap": true,
+ "note": "Falle: Verneinung + Verschiebung ohne Entscheidung -> other"
+}

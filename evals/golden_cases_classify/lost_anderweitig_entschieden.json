@@ -1,0 +1,13 @@
+{
+ "name": "lost_anderweitig_entschieden",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Ihr Angebot",
+ "attachments": [],
+ "body": "Hallo,\n\nwir haben uns anderweitig entschieden. Trotzdem danke für die schnelle Bearbeitung!\n\nGrüße\nK. Weiß",
+ "label": "lost",
+ "evidence_any": [
+  "wir haben uns anderweitig entschieden"
+ ],
+ "trap": false,
+ "note": ""
+}

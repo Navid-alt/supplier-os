@@ -1,0 +1,16 @@
+{
+ "name": "frage_lieferorganisation",
+ "note": "Freitext-Frage; nur fakten verwenden; Ton-Review ausstehend",
+ "context": {
+  "verfahren": "Lieferung von Absperrklappen für das Klärwerk Süd",
+  "auftraggeber": "Abwasserverband Süd",
+  "firma": "Ventil & Partner Handels GmbH",
+  "frage": "Beschreiben Sie Ihre Lieferorganisation und die Sicherstellung der Liefertermine.",
+  "fakten": [
+   "Zentrallager in Musterstadt mit 4.500 Artikeln staendig vorraetig",
+   "Anlieferung frei Baustelle durch eigene Fahrzeuge im Umkreis 150 km",
+   "Herstellerlieferzeiten ARI-Armaturen 10 Arbeitstage bei Lagerware",
+   "fester Ansprechpartner im Innendienst je Auftrag"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "lv_produktzertifikate",
+ "source": "synthetisch (LV-Vorspann); Label-Review ausstehend",
+ "text": "Vorbemerkungen Trinkwasser: Alle Armaturen für den Trinkwasserbereich müssen über eine DVGW-Baumusterprüfung nach EN 1074 verfügen und den Anforderungen der UBA-Metallbewertungsgrundlage entsprechen. Für die eingesetzten Beschichtungen ist der GSK-Nachweis (RAL-GZ 662) zu erbringen. Position 10: Absperrklappe DN 200 PN 16, Gehäuse GGG-40, 40 Stück.",
+ "criteria": [
+  {
+   "family": "produkt",
+   "binds": "product",
+   "must_quote": "DVGW-Baumusterprüfung nach EN 1074"
+  },
+  {
+   "family": "produkt",
+   "binds": "product",
+   "must_quote": "UBA-Metallbewertungsgrundlage"
+  },
+  {
+   "family": "produkt",
+   "binds": "product",
+   "must_quote": "GSK-Nachweis"
+  }
+ ],
+ "optional": []
+}

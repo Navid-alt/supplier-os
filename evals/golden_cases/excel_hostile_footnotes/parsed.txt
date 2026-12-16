@@ -1,0 +1,9 @@
+Anfrage 2026-114
+Objekt: Pumpwerk Süd
+
+Menge	|	Bezeichnung
+6 Stck.	|	Absperrklappe DN125 PN16 Zwischenflansch *
+4 Stck.	|	Absperrklappe DN150 PN16 Zwischenflansch *
+
+* alle Positionen in V4A ausführen
+Lieferung KW 38

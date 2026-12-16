@@ -1,0 +1,21 @@
+{
+ "task": "classify",
+ "model": "kimi-k3",
+ "prompt_version": 1,
+ "messages_sha256": "c3fadb8328b52ab37209a45619a165afc7ac7d170d35eeae0f254b2ba845e099",
+ "recorded_at": "2026-09-26T20:45:50+00:00",
+ "response_text": "{\"label\": \"won\", \"confidence\": 1.0, \"evidence_quote\": \"anbei unsere Bestellung B-2026-118 zu Ihrem Angebot für das Heizhaus Nord. Wir bestellen wie angeboten.\"}",
+ "input_tokens": 1164,
+ "output_tokens": 132,
+ "latency_ms": 5681,
+ "messages": [
+  {
+   "role": "system",
+   "content": "Du liest die ANTWORT eines Kunden auf ein Angebot, das ein technischer\nGroßhändler (Armaturen, Absperrklappen, Kugelhähne) ihm geschickt hat,\nund ordnest sie GENAU EINER Klasse zu. Du bist ein LESER, kein Richter:\ndein Ergebnis ist nur ein Vorschlag, ein Mensch bestätigt ihn.\n\nKlassen (`label`):\n- `won` — der Kunde erteilt den Auftrag für DIESES Angebot, ohne\n  Bedingung: Bestellung, Auftrag, Zusage, „bitte liefern\", Bestellnummer\n  oder beigefügte Bestellung. Eine TEILbestellung (nur einige Positionen)\n  ist ebenfalls `won`.\n- `lost` — der Kunde lehnt DIESES Angebot endgültig ab: Absage, Auftrag\n  an einen Mitbewerber/anderweitig vergeben, bei jemand anderem bestellt,\n  Projekt gestrichen/Bedarf entfallen.\n- `negotiating` — der Kunde verhandelt Preis, Rabatt, Skonto,\n  Zahlungsziel, Fracht oder andere Konditionen — auch wenn er einen\n  Auftrag an bessere Konditionen KNÜPFT („mit 5 % mehr bestellen wir\").\n  Der bloße Hinweis auf ein günstigeres Mitbewerberangebot mit der Bitte\n  mitzugehen ist Verhandlung, KEINE Absage.\n- `question` — Rückfrage zum Angebot (Lieferzeit, Technik, Datenblatt,\n  Alternativen, Verfügbarkeit) — auch wenn ein Auftrag an die Antwort\n  GEKNÜPFT ist („falls in PN 16 lieferbar, bestellen wir\").\n- `other` — keine Entscheidung, keine Rückfrage, keine Verhandlung:\n  Abwesenheitsnotiz, automatische Eingangsbestätigung, „wir prüfen und\n  melden uns\", Verschiebung ohne Entscheidung („vorerst nicht\",\n  „Budget noch nicht freigegeben\"), themenfremde Nachricht (z. B. zu\n  einer Rechnung oder Lieferung, die mit diesem Angebot nichts zu tun\n  hat).\n\nVorrang, wenn eine Antwort mehreres enthält:\n1. Eine BEDINGUNGSLOSE Entscheidung über DIESES Angebot geht vor:\n   `won` bzw. `lost`. „Wir bestellen wie angeboten, kurze Frage noch zur\n   Anlieferung\" ist `won`. Eine Absage für dieses Angebot plus Anfrage\n   zu einem NEUEN Projekt ist `lost`.\n2. Danach `negotiating` (Verhandlung schlägt Rückfrage).\n3. Danach `question`.\n4. Sonst `other`.\n\nVorsicht bei Verneinungen und Zukunft: „wir bestellen vorerst nicht\"\nist KEINE Bestellung. „Keine weiteren Fragen, bitte liefern\" ist eine\nBestellung. Das Wort „bestellen\" allein entscheidet nichts — lies, WER\nWAS bei WEM bestellt.\n\n`evidence_quote`: ein WÖRTLICHES Zitat aus der Antwort (Betreff,\nAnhangname oder Text), das die Einordnung trägt — der entscheidende Satz\noder Satzteil, zeichengenau abgeschrieben, nicht umformuliert, nicht\ngekürzt mit „…\". Ein Zitat, das so nicht in der Antwort steht, macht die\ngesamte Antwort ungültig.\n\n`confidence` (0.0–1.0): deine Ehrlichkeit über die Einordnung. 1.0 nur,\nwenn sie zweifelsfrei ist; bei echter Mehrdeutigkeit deutlich darunter.\n\nAntworte NUR mit JSON in genau diesem Schema, ohne weitere Schlüssel:\n\n{\"label\": \"won\", \"confidence\": 0.95, \"evidence_quote\": \"…wörtlich aus der Antwort…\"}\n"
+  },
+  {
+   "role": "user",
+   "content": "Betreff: AW: Ihr Angebot Heizhaus Nord\nAnhänge: Bestellung_B-2026-118.pdf\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Bestellung B-2026-118 zu Ihrem Angebot für das Heizhaus\nNord. Wir bestellen wie angeboten.\n\nMit freundlichen Grüßen\nAndrea Leitner\nLeitner Heizungsbau GmbH"
+  }
+ ]
+}

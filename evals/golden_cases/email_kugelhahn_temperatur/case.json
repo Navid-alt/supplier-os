@@ -1,0 +1,57 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": ["temperatur", "lieferadresse", "signature-address-trap"],
+  "label_note": "Contract v4 case (2026-09-25). '-10…+90 °C' is a range -> [-10, 90]; 'Heißwasser 130°C' is a single operating point -> [130, 130] with medium heisswasser. Delivery goes to the Lieferanschrift (Am Hafen 7, D-28197 Bremen), NOT the signature address (Brauereiweg 1, 28195 Bremen). The seed Kugelhähne carry no T-max: positions 2 and 3 must stay open ('T-max nicht im Katalog — prüfen'), position 1 states no temperature and matches.",
+  "ground_truth": {
+    "family": "kugelhahn",
+    "references_previous": false,
+    "lieferadresse": {
+      "text": "Brauerei Hofmann KG, Wareneingang Tor 2, Am Hafen 7, D-28197 Bremen",
+      "strasse": "Am Hafen 7",
+      "plz": "28197",
+      "ort": "Bremen",
+      "land": "DE"
+    },
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": ["8", "Stk"],
+        "specs": {
+          "dn": 25,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG"
+        },
+        "match_article_no": "KH-25-40-14408"
+      },
+      {
+        "line_no": 2,
+        "quantity": ["3", "Stk"],
+        "specs": {
+          "dn": 32,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "temperatur": [-10, 90]
+        },
+        "match_article_no": null
+      },
+      {
+        "line_no": 3,
+        "quantity": ["2", "Stk"],
+        "specs": {
+          "dn": 20,
+          "pn": 40,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "medium": "heisswasser",
+          "temperatur": [130, 130]
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

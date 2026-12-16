@@ -1,0 +1,36 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "clean",
+    "zoll",
+    "asap"
+  ],
+  "ground_truth": {
+    "family": "kugelhahn",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "10",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 15,
+          "pn": 63,
+          "werkstoff": "1.4408",
+          "anschluss": "IG",
+          "liefertermin": [
+            "2026-07-15",
+            "2026-07-15"
+          ]
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

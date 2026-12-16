@@ -1,0 +1,13 @@
+{
+ "name": "won_bestellung_gemaess_angebot",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Ihre Anfrage Absperrklappen DN 100",
+ "attachments": [],
+ "body": "Guten Tag Herr Berger,\n\nhiermit bestellen wir gemäß Ihrem Angebot vom 18.09.2026 alle Positionen zu den genannten Preisen. Liefertermin wie besprochen KW 41.\n\nMit freundlichen Grüßen\nSabine Hofer\nEinkauf\nHofer Haustechnik GmbH\n\nAm 18.09.2026 um 14:12 schrieb Vertrieb <vertrieb@grosshandel.example>:\n> Sehr geehrte Damen und Herren,\n>\n> vielen Dank für Ihre Anfrage. Gerne bieten wir Ihnen an:\n>\n> Pos. 1: 6 Stk Absperrklappe DN 100 PN 16\n>         Einzelpreis 312.00 EUR — Gesamt 1872.00 EUR\n>\n> Gesamtsumme netto: 1872.00 EUR\n> Wir freuen uns auf Ihre Rückmeldung.\n>\n> Mit freundlichen Grüßen\n> Ihr Vertriebsteam",
+ "label": "won",
+ "evidence_any": [
+  "hiermit bestellen wir"
+ ],
+ "trap": false,
+ "note": "klare Bestellung; zitierte Angebotsmail darunter wird abgeschnitten"
+}

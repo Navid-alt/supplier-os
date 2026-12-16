@@ -1,0 +1,14 @@
+{
+ "name": "negotiating_rabatt",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot 2026-305",
+ "attachments": [],
+ "body": "Sehr geehrte Frau Steiner,\n\nder Preis liegt deutlich über unserem Budget. Mit weiteren 5 % Nachlass kommen wir ins Geschäft.\n\nMit freundlichen Grüßen\nG. Mayrhofer",
+ "label": "negotiating",
+ "evidence_any": [
+  "5 % Nachlass",
+  "deutlich über unserem Budget"
+ ],
+ "trap": false,
+ "note": ""
+}

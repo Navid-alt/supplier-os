@@ -1,0 +1,13 @@
+{
+ "name": "negotiating_zahlungsziel",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Ihr Angebot vom 16.09.",
+ "attachments": [],
+ "body": "Sehr geehrte Damen und Herren,\n\ngrundsätzlich passt das Angebot. Wenn wir uns auf 60 Tage Zahlungsziel einigen können, bestellen wir diese Woche noch.\n\nMfG\nH. Gruber\nGruber Installationen",
+ "label": "negotiating",
+ "evidence_any": [
+  "60 Tage Zahlungsziel"
+ ],
+ "trap": true,
+ "note": "Falle: Bestellung an Konditionen geknüpft -> negotiating"
+}

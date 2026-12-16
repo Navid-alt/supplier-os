@@ -1,0 +1,53 @@
+{
+ "name": "ted_mixed_eignung",
+ "source": "TED; Label-Review ausstehend",
+ "text": "Folgende Anforderungen sind im Rahmen der Eignung zwingend nachzuweisen: A = Ausschluss Finanzielle Leistungsfähigkeit:  - Betriebs- bzw. Berufshaftpflichtversicherung mit Deckungssummen für Personen- und Sachschäden in Höhe von mindestens 3 Mio. EUR und Vermögensschäden in Höhe von mindestens 1 Mio. EUR pro Jahr,  alternativ: im Auftragsfall wird  bestehende Betriebs- bzw. Berufshaftpflichtversicherung gem. der vorstehenden Vorgaben aufgestockt (A); - Bruttogesamtumsatz des Unternehmens bezogen auf die letzten 3 Geschäftsjahre  Technische Leistungsfähigkeit/Fachkunde:  Los 1: Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung und Inbetriebnahme eines Multimaterialdruckers für die additive Fertigung keramischer Werkstoffe mit mindestens zwei simultan verarbeitbaren Materialkomponenten vorgelegt werden, darüber hinaus muss mind. ein Y2O3 und ein SiO2 basiertes Material als Schlicker erfolgreich verdruckt worden sein. Los 2: Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung eines Rotationsrheometers für die Charakterisierung viskoelastischer Werkstoffe mit temperierbaren Messsystemen und einem Drehmomentenbereich kleiner/gleich 5 nNm (unteres Ende) bis größer/gleich 200 mNm vorgelegt werden, wobei mindestens eine Referenz die Inbetriebnahme sowie Anwenderschulung beim Endkunden umfasst. Mindestens eine der drei Referenzen muss zusätzlich die Integration einer steuerbaren UV-Lichtquelle (Ansteuerung aus der Rheometer-Software) in das Messsystem belegen. Los 3: Es müssen zwei Referenzen für Pulver-Analytik und eine Referenz für Dünnschicht-Analytik aus den letzten fünf Jahren zur Auslieferung eines Röntgendiffraktometers (XRD) für die qualitative und quantitative Phasenanalyse vorgelegt werden, wobei mindestens eine Referenz die Installation, Gerätejustage und Einweisung des Laborpersonals in einem Forschungs- oder Industrielabor umfasst. Los 4: Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung einer Anlage zur Thermomechanischen Analyse (TMA) für die Bestimmung von Ausdehnungskoeffizienten und mechanischen Kennwerten im Temperaturbereich bis mindestens 1.600 °C mittels SiC-Heizelement vorgelegt werden. Mindestens eine der drei Referenzen muss die vollständige Inbetriebnahme vor Ort sowie eine Anwenderschulung einschließlich applikationsspezifischer Einweisung (mindestens zwei Personen) beim Endkunden umfassen. Los 5: Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung einer CNC-gesteuerten Hochpräzisions-Drehmaschine für die Bearbeitung metallischer Werkstoffe mit einer Positioniergenauigkeit nach DIN 8605 (Werkzeugmachergenauigkeit) vorgelegt werden, wobei mindestens eine Referenz die Integration in eine bestehende Fertigungsumgebung sowie die Einweisung des Bedienpersonals umfassen muss. Los 6: Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung einer CNC-gesteuerten Drahterodieranlage für die funkenerosive Präzisionsbearbeitung metallischer Werkstoffe mit einer Schnittgenauigkeit von kleiner/gleich 5 µm vorgelegt werden, wobei mindestens eine Referenz die Inbetriebnahme und Schulung des Bedienpersonals beim Endkunden umfassen muss. Los 7:  Es müssen drei Referenzen aus den letzten fünf Jahren zur Auslieferung und Installation einer Druckerhöhungspumpe mit einem Nenndruck von mindestens 300 bar für den industriellen Dauerbetrieb vorgelegt werden wobei mindestens eine Referenz die hydraulische Integration in eine bestehende Anlage sowie die Inbetriebnahme unter realen Betriebsbedingungen umfassen muss.",
+ "criteria": [
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "Betriebs- bzw. Berufshaftpflichtversicherung"
+  },
+  {
+   "family": "eignung-wirtschaftlich",
+   "binds": "bidder",
+   "must_quote": "Bruttogesamtumsatz"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Multimaterialdruckers"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Rotationsrheometers"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Röntgendiffraktometers"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Thermomechanischen Analyse"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Hochpräzisions-Drehmaschine"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Drahterodieranlage"
+  },
+  {
+   "family": "eignung-technisch",
+   "binds": "bidder",
+   "must_quote": "Druckerhöhungspumpe"
+  }
+ ],
+ "optional": []
+}

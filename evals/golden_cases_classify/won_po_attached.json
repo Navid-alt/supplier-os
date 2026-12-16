@@ -1,0 +1,16 @@
+{
+ "name": "won_po_attached",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Kugelhähne",
+ "attachments": [
+  "Bestellung_4711.pdf"
+ ],
+ "body": "Hallo,\n\nanbei unsere Bestellung Nr. 4711 zu Ihrem Angebot. Bitte senden Sie uns eine Auftragsbestätigung.\n\nFreundliche Grüße\nM. Aigner",
+ "label": "won",
+ "evidence_any": [
+  "Bestellung Nr. 4711",
+  "Bestellung_4711.pdf"
+ ],
+ "trap": false,
+ "note": "Bestellung als Anhang (Bestellnummer im Text)"
+}

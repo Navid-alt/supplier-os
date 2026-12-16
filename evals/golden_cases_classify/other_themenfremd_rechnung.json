@@ -1,0 +1,13 @@
+{
+ "name": "other_themenfremd_rechnung",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot",
+ "attachments": [],
+ "body": "Hallo,\n\nkönnten Sie uns die Rechnung zu Lieferschein 88231 vom August noch einmal als PDF schicken? Die ist bei uns in der Buchhaltung untergegangen.\n\nDanke\nBuchhaltung Hofer Haustechnik",
+ "label": "other",
+ "evidence_any": [
+  "Rechnung zu Lieferschein 88231"
+ ],
+ "trap": true,
+ "note": "Falle: Frage, aber nicht zu diesem Angebot -> other"
+}

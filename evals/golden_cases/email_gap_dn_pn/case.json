@@ -1,0 +1,43 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "gap",
+    "multi-field-gap"
+  ],
+  "ground_truth": {
+    "family": "kugelhahn",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "6",
+          "Stk"
+        ],
+        "specs": {
+          "werkstoff": [
+            "1.4301",
+            "1.4307",
+            "1.4404",
+            "1.4408"
+          ],
+          "anschluss": "IG"
+        },
+        "match_article_no": null
+      }
+    ],
+    "gaps": [
+      {
+        "line_no": 1,
+        "field": "dn"
+      },
+      {
+        "line_no": 1,
+        "field": "pn"
+      }
+    ],
+    "trap": null
+  }
+}

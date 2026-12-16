@@ -1,0 +1,37 @@
+{
+  "input_kind": "scan",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "scan",
+    "ocr",
+    "artifact-pending"
+  ],
+  "artifact_note": "REAL scanned/fax inquiry pending (input.pdf). parsed.txt simulates typical OCR output incl. 1/l and 0/O confusions; labels hold the true values.",
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "15",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 80,
+          "pn": 10,
+          "werkstoff": "GGG40",
+          "anschluss": "wafer",
+          "liefertermin": [
+            "2026-09-15",
+            "2026-09-15"
+          ]
+        },
+        "match_article_no": "AK-80-10-GGG40"
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

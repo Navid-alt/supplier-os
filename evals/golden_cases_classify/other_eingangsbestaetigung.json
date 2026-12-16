@@ -1,0 +1,14 @@
+{
+ "name": "other_eingangsbestaetigung",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "Automatische Antwort: AW: Angebot",
+ "attachments": [],
+ "body": "Dies ist eine automatisch generierte Eingangsbestätigung. Ihre Nachricht ist bei uns eingegangen und wird schnellstmöglich bearbeitet. Bitte antworten Sie nicht auf diese E-Mail.",
+ "label": "other",
+ "evidence_any": [
+  "Eingangsbestätigung",
+  "Automatische Antwort"
+ ],
+ "trap": true,
+ "note": ""
+}

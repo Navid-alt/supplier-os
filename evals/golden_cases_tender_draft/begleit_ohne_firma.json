@@ -1,0 +1,18 @@
+{
+ "name": "begleit_ohne_firma",
+ "note": "Falle: firma leer — kein Platzhalter, keine erfundene Firmierung",
+ "context": {
+  "verfahren": "Lieferung Kugelhähne DN 50 bis DN 150 für den Netzbetrieb",
+  "auftraggeber": "Gemeindewerke Beispielhausen",
+  "frist": "2026-10-01",
+  "firma": null,
+  "positionen": {
+   "anzahl": 24,
+   "bepreist": 24
+  },
+  "anlagen": [
+   "Preisblatt",
+   "Eigenerklärung §§ 123, 124 GWB"
+  ]
+ }
+}

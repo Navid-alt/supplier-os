@@ -1,0 +1,36 @@
+{
+  "input_kind": "email",
+  "ref_date": "2026-07-15",
+  "tags": [
+    "clean",
+    "single-position"
+  ],
+  "ground_truth": {
+    "family": "absperrklappe",
+    "references_previous": false,
+    "lieferadresse": null,
+    "positions": [
+      {
+        "line_no": 1,
+        "quantity": [
+          "5",
+          "Stk"
+        ],
+        "specs": {
+          "dn": 100,
+          "pn": 16,
+          "werkstoff": "GGG40",
+          "anschluss": "wafer",
+          "medium": "kuehlwasser",
+          "liefertermin": [
+            "2026-08-24",
+            "2026-08-30"
+          ]
+        },
+        "match_article_no": "AK-100-16-GGG40"
+      }
+    ],
+    "gaps": [],
+    "trap": null
+  }
+}

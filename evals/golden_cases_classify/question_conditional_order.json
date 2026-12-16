@@ -1,0 +1,13 @@
+{
+ "name": "question_conditional_order",
+ "source": "synthetisch; Label-Review ausstehend",
+ "subject": "AW: Angebot Absperrklappen PN 10",
+ "attachments": [],
+ "body": "Guten Tag,\n\nfalls Position 2 auch in PN 16 statt PN 10 lieferbar ist, würden wir den Auftrag erteilen. Ist das möglich?\n\nViele Grüße\nS. Brandstätter",
+ "label": "question",
+ "evidence_any": [
+  "falls Position 2 auch in PN 16"
+ ],
+ "trap": true,
+ "note": "Falle: Auftrag an eine technische Antwort geknüpft -> question"
+}
