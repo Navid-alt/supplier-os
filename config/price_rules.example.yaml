@@ -1,0 +1,74 @@
+# Preisregeln — Ergebnis des Konditions-Workshops (DEMO-Beispiel)
+#
+# Einspielen:
+#   python -m scripts.import_price_rules config/price_rules.yaml --dry-run
+#   python -m scripts.import_price_rules config/price_rules.yaml
+#
+# Regeln werden NIE überschrieben: eine geänderte Regel wird als neue
+# Version eingefügt, die alte bleibt als Historie erhalten. Identität einer
+# Regel = Typ + Name + Kunde — wer eine Regel umbenennt, legt eine neue an.
+#
+# Vorrang ("das Spezifischste gewinnt"):
+#   Artikel  >  Rabattgruppe  >  Produktfamilie  >  alle Artikel
+# Eine Rabattgruppen-Kondition ERSETZT den Stammrabatt für ihre Artikel,
+# sie wird nicht zusätzlich abgezogen. Innerhalb derselben Stufe gewinnt
+# die kundenspezifische Regel vor der allgemeinen. Mengenstaffeln werden
+# danach multiplikativ angewendet. Mindestmargen prüfen nur (Warnung im
+# Review), sie ändern nie einen Preis.
+#
+# Felder:
+#   name          Pflicht, frei wählbar (erscheint in der Preistransparenz)
+#   customer      ERP-Kundennummer in Anführungszeichen; weglassen = alle Kunden
+#   type          discount | quantity_break | floor_margin
+#   scope         all | rabattgruppe | family | article   (Standard: all)
+#   rabattgruppe / family / article_no   der Geltungsbereich zum scope —
+#                 Codes IMMER in Anführungszeichen ("012" bleibt "012")
+#   discount_pct  Rabatt in % (type discount)
+#   tiers         Staffel: Liste aus {min_qty, discount_pct} (type quantity_break)
+#   floor_pct     Mindestmarge in % (type floor_margin)
+#   valid_from / valid_to   optional, Kalendertage inklusive (Wiener Zeit)
+#   active        optional, false = Regel stilllegen (neue, inaktive Version)
+
+rules:
+  # Stammrabatt des Kunden auf alles, was keine spezifischere Kondition hat
+  - name: Stammkunden-Rabatt Bauhaus
+    customer: "10023"
+    type: discount
+    scope: all
+    discount_pct: 12
+
+  # Edelstahl-Klappen (Rabattgruppe AKE): 18 % statt der 12 %
+  - name: Rabattgruppe AKE Bauhaus
+    customer: "10023"
+    type: discount
+    scope: rabattgruppe
+    rabattgruppe: "AKE"
+    discount_pct: 18
+
+  # Aktion auf Kugelhähne für alle Kunden, befristet. Achtung: als
+  # Familien-Kondition ERSETZT sie auch den Stammrabatt eines Kunden —
+  # das Review zeigt dann den Hinweis "allgemeine Regel ersetzt die
+  # Kundenkondition".
+  - name: Herbstaktion Kugelhahn
+    type: discount
+    scope: family
+    family: kugelhahn
+    discount_pct: 15
+    valid_from: 2026-10-01
+    valid_to: 2026-12-31
+
+  # Mengenstaffel für Absperrklappen: ab 10 Stück 3 %, ab 50 Stück 5 %
+  - name: Staffel Absperrklappen
+    type: quantity_break
+    scope: family
+    family: absperrklappe
+    tiers:
+      - {min_qty: 10, discount_pct: 3}
+      - {min_qty: 50, discount_pct: 5}
+
+  # Mindestmarge für Kugelhähne höher als der Standard (15 %)
+  - name: Mindestmarge Kugelhahn
+    type: floor_margin
+    scope: family
+    family: kugelhahn
+    floor_pct: 20

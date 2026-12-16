@@ -1,0 +1,30 @@
+# Caddy fronting the single-tenant stack (S7b). Automatic HTTPS via
+# Let's Encrypt — DOMAIN and ACME_EMAIL come from the box's .env
+# through the compose environment.
+{
+	email {$ACME_EMAIL}
+}
+
+{$DOMAIN} {
+	encode gzip
+
+	# The capture upload (POST /inquiries/capture) is the one multipart
+	# route. The app refuses a DECLARED Content-Length over
+	# app.capture.MAX_CAPTURE_BYTES (100 MiB), but Starlette spools file
+	# parts without a limit, so a chunked upload without Content-Length
+	# would be written to disk in full before any app-side cap runs.
+	# The proxy enforces the same ceiling on the bytes actually sent.
+	@capture path /inquiries/capture
+	request_body @capture {
+		max_size 100MiB
+	}
+
+	reverse_proxy api:8000
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+}

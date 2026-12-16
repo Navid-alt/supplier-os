@@ -1,0 +1,76 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "SIM", "UP", "I", "DTZ", "PIE", "PERF", "C901"]
+ignore = [
+    "E501",   # long German copy strings and primary-source RIS URLs
+    "UP017",  # keep explicit timezone.utc for clarity across 3.11/3.12
+]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 18
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = [
+    "fastapi.Depends",
+    "fastapi.Body",
+    "fastapi.Query",
+    "fastapi.File",
+    "fastapi.Form",
+    "fastapi.Header",
+    "fastapi.Path",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"migrations/versions/*.py" = ["F401", "UP"]
+"tests/*.py" = ["B017", "DTZ001", "DTZ005", "DTZ007", "DTZ011"]
+# Legacy deterministic XML/date/catalog parsers deferred from Phase 3 decomposition
+"app/normalization.py" = ["C901"]
+"app/tenders/at_eforms.py" = ["C901"]
+"app/tenders/awards.py" = ["C901"]
+"app/tenders/criteria.py" = ["C901"]
+"app/tenders/kerndaten.py" = ["C901"]
+"app/tenders/lv.py" = ["C901"]
+"scripts/import_customers.py" = ["C901"]
+"scripts/import_datanorm.py" = ["C901"]
+"scripts/import_price_rules.py" = ["C901"]
+
+[tool.mypy]
+python_version = "3.11"
+follow_imports = "silent"
+warn_unused_ignores = true
+warn_redundant_casts = true
+check_untyped_defs = true
+ignore_missing_imports = true
+files = [
+    "app/config.py",
+    "app/auth.py",
+    "app/health.py",
+    "app/observability.py",
+    "app/rawstore.py",
+    "app/pricing.py",
+    "app/quoting.py",
+    "app/matching.py",
+    "app/intake.py",
+    "app/kpi.py",
+    "app/review.py",
+    "app/review_queries.py",
+    "app/inbox_queries.py",
+    "app/schemas.py",
+    "app/response_schemas.py",
+    "app/state_machine.py",
+    "app/prompt_packs.py",
+    "app/time_utils.py",
+    "app/logging_config.py",
+    "app/db.py",
+    "app/tenders/safexml.py",
+    "app/tenders/evidence_rules.py",
+    "app/tenders/deadlines.py",
+    "app/tenders/gonogo.py",
+    "app/tenders/procedure.py",
+    "app/tenders/profile.py",
+    "app/tenders/relevance.py",
+    "app/routes",
+]

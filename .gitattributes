@@ -1,0 +1,17 @@
+# Normalize to LF in the repo regardless of contributor OS — these files are
+# volume-mounted into Linux containers.
+* text=auto
+# shell scripts run under Linux bash (containers, the server): a CRLF
+# checkout on Windows broke `set -euo pipefail` in the dev container
+*.sh text eol=lf
+# Demo data is byte-exact: the recorded LLM answers (demo/recordings) are
+# keyed by the text these files produce, so no line-ending conversion.
+demo/inquiries/** -text
+demo/history/** -text
+demo/replies/** -text
+demo/en/inquiries/** -text
+demo/en/history/** -text
+demo/en/replies/** -text
+demo/tender/eforms/** -text
+# Windows launchers must keep CRLF (cmd.exe misreads LF-only batch files)
+*.cmd text eol=crlf

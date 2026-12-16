@@ -1,0 +1,19 @@
+{
+  "_comment": "T4 go/no-go Firmenprofil. Kopie als company_profile.json (gitignored) ausfüllen — leere Felder ergeben ehrliche 'unknown'-Bewertungen, nie einen Rateversuch.",
+  "company_name": null,
+  "street": null,
+  "pcode": null,
+  "city": null,
+  "country": null,
+  "founded_year": null,
+  "annual_revenue_eur": null,
+  "employees": null,
+  "certs": [],
+  "haftpflicht_deckung_eur": null,
+  "pq_registers": [],
+  "qes_available": null,
+  "russia_declaration_clean": null,
+  "manufacturer_certs": {
+    "_comment": "Zertifikats-Durchreiche der Hersteller, z.B. {\"ari\": [\"DVGW\", \"GSK\"], \"ksb\": [\"DVGW\"]}"
+  }
+}

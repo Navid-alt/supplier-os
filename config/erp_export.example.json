@@ -1,0 +1,20 @@
+{
+  "_kommentar": "Spaltenspezifikation fuer die ERP-Uebergabedatei (GET /inquiries/{id}/quote.csv bzw. quote.xlsx). Pfad in ERP_EXPORT_CONFIG setzen; ohne Datei gilt genau dieses Standardlayout. Reihenfolge und Ueberschriften frei, 'field' aus: quote_no, quote_version, quote_date, customer_no, customer_name, line_no, article_no, name, quantity, unit, unit_price (Listenpreis netto vor Rabatt), net_unit_price (nach Rabatt), discount_pct, line_total, currency, flag. Nicht bepreiste Positionen kommen mit LEEREN Preisfeldern und dem Grund in 'flag'.",
+  "delimiter": ";",
+  "decimal": ",",
+  "encoding": "utf-8-sig",
+  "columns": [
+    {"header": "Angebotsnr", "field": "quote_no"},
+    {"header": "Version", "field": "quote_version"},
+    {"header": "Kundennr", "field": "customer_no"},
+    {"header": "Pos", "field": "line_no"},
+    {"header": "Artikelnummer", "field": "article_no"},
+    {"header": "Bezeichnung", "field": "name"},
+    {"header": "Menge", "field": "quantity"},
+    {"header": "Einheit", "field": "unit"},
+    {"header": "Einzelpreis netto", "field": "unit_price"},
+    {"header": "Rabatt %", "field": "discount_pct"},
+    {"header": "Gesamt netto", "field": "line_total"},
+    {"header": "Hinweis", "field": "flag"}
+  ]
+}
