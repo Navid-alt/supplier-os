@@ -5,7 +5,7 @@ alembic==1.13.*
 psycopg[binary]==3.2.*
 redis==5.0.*
 rq==1.16.*
-pydantic==2.8.*
+pydantic==2.14.*
 pydantic-settings==2.4.*
 openpyxl==3.1.*   # xlsx parsing (Session 2) + golden-case artifact authoring
 xlrd==2.0.1           # legacy .xls attachments (BIFF, cached formula values)
