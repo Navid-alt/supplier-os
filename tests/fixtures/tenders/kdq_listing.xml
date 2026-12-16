@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kdq xmlns="http://www.brz.gv.at/eproc/kdq/20180626">
+    <header>
+        <publisher>Dachverband der Sozialversicherungsträger</publisher>
+        <contact-person>Abteilung RLVB</contact-person>
+        <contact-email>recht.allgemein@sozialversicherung.at</contact-email>
+    </header>
+    <item id="202604" lastmod="2026-03-19T12:00:02.304886">
+        <url>https://opendata.sozialversicherung.at/BVergG/202604.xml</url>
+    </item>
+    <item id="202603" lastmod="2026-03-19T12:00:02.304886">
+        <url>https://opendata.sozialversicherung.at/BVergG/202603.xml</url>
+    </item>
+    <item id="202602" lastmod="2026-03-19T12:00:02.304886">
+        <url>https://opendata.sozialversicherung.at/BVergG/202602.xml</url>
+    </item>
+    <item id="202601" lastmod="2026-03-19T12:00:02.304886">
+        <url>https://opendata.sozialversicherung.at/BVergG/202601.xml</url>
+    </item>
+    <item id="202507" lastmod="2025-04-23T12:00:01.444188">
+        <url>https://opendata.sozialversicherung.at/BVergG/202507.xml</url>
+    </item>
+    <item id="202506" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202506.xml</url>
+    </item>
+    <item id="202505" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202505.xml</url>
+    </item>
+    <item id="202504" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202504.xml</url>
+    </item>
+    <item id="202503" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202503.xml</url>
+    </item>
+    <item id="202502" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202502.xml</url>
+    </item>
+    <item id="202501" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202501.xml</url>
+    </item>
+    <item id="202411" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202411.xml</url>
+    </item>
+    <item id="202410" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202410.xml</url>
+    </item>
+    <item id="202409" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202409.xml</url>
+    </item>
+    <item id="202408" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202408.xml</url>
+    </item>
+    <item id="202407" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202407.xml</url>
+    </item>
+    <item id="202406" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202406.xml</url>
+    </item>
+    <item id="202405" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202405.xml</url>
+    </item>
+    <item id="202404" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202404.xml</url>
+    </item>
+    <item id="202403" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202403.xml</url>
+    </item>
+    <item id="202402" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202402.xml</url>
+    </item>
+    <item id="202401" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202401.xml</url>
+    </item>
+    <item id="202306" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202306.xml</url>
+    </item>
+    <item id="202305" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202305.xml</url>
+    </item>
+    <item id="202304" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202304.xml</url>
+    </item>
+    <item id="202303" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202303.xml</url>
+    </item>
+    <item id="202302" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202302.xml</url>
+    </item>
+    <item id="202301" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202301.xml</url>
+    </item>
+    <item id="202205" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202205.xml</url>
+    </item>
+    <item id="202204" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202204.xml</url>
+    </item>
+    <item id="202203" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202203.xml</url>
+    </item>
+    <item id="202202" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202202.xml</url>
+    </item>
+    <item id="202201" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202201.xml</url>
+    </item>
+    <item id="202101" lastmod="2025-04-11T12:00:01.315092">
+        <url>https://opendata.sozialversicherung.at/BVergG/202101.xml</url>
+    </item>
+</kdq>

@@ -1,0 +1,196 @@
+{
+  "title-proc": {
+    "deu": "Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg"
+  },
+  "notice-type": "can-standard",
+  "publication-number": "16358-2026",
+  "result-value-notice": "300755",
+  "winner-country": [
+    "DEU",
+    "DEU",
+    "DEU",
+    "DEU",
+    "DEU"
+  ],
+  "framework-agreement-lot": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none"
+  ],
+  "total-value-cur": [
+    "EUR"
+  ],
+  "procedure-identifier": "21ba51a4-2783-45cb-8b80-a1563ef7b275",
+  "total-value": 300755,
+  "buyer-country": [
+    "DEU"
+  ],
+  "tender-value-cur": [
+    "EUR"
+  ],
+  "tender-value": [
+    "93330",
+    "152950",
+    "29924",
+    "7971",
+    "16580"
+  ],
+  "procedure-type": "open",
+  "classification-cpv": [
+    "34144210",
+    "42122110",
+    "35111000",
+    "34144210",
+    "34144210",
+    "35111000",
+    "35111000",
+    "42122110"
+  ],
+  "contract-nature": [
+    "supplies",
+    "supplies",
+    "supplies",
+    "supplies",
+    "supplies",
+    "supplies"
+  ],
+  "publication-date": "2026-01-12+01:00",
+  "buyer-name": {
+    "deu": [
+      "Gemeinde Wiesent"
+    ]
+  },
+  "links": {
+    "xml": {
+      "MUL": "https://ted.europa.eu/en/notice/16358-2026/xml"
+    },
+    "pdf": {
+      "BUL": "https://ted.europa.eu/bg/notice/16358-2026/pdf",
+      "SPA": "https://ted.europa.eu/es/notice/16358-2026/pdf",
+      "CES": "https://ted.europa.eu/cs/notice/16358-2026/pdf",
+      "DAN": "https://ted.europa.eu/da/notice/16358-2026/pdf",
+      "DEU": "https://ted.europa.eu/de/notice/16358-2026/pdf",
+      "EST": "https://ted.europa.eu/et/notice/16358-2026/pdf",
+      "ELL": "https://ted.europa.eu/el/notice/16358-2026/pdf",
+      "ENG": "https://ted.europa.eu/en/notice/16358-2026/pdf",
+      "FRA": "https://ted.europa.eu/fr/notice/16358-2026/pdf",
+      "GLE": "https://ted.europa.eu/ga/notice/16358-2026/pdf",
+      "HRV": "https://ted.europa.eu/hr/notice/16358-2026/pdf",
+      "ITA": "https://ted.europa.eu/it/notice/16358-2026/pdf",
+      "LAV": "https://ted.europa.eu/lv/notice/16358-2026/pdf",
+      "LIT": "https://ted.europa.eu/lt/notice/16358-2026/pdf",
+      "HUN": "https://ted.europa.eu/hu/notice/16358-2026/pdf",
+      "MLT": "https://ted.europa.eu/mt/notice/16358-2026/pdf",
+      "NLD": "https://ted.europa.eu/nl/notice/16358-2026/pdf",
+      "POL": "https://ted.europa.eu/pl/notice/16358-2026/pdf",
+      "POR": "https://ted.europa.eu/pt/notice/16358-2026/pdf",
+      "RON": "https://ted.europa.eu/ro/notice/16358-2026/pdf",
+      "SLK": "https://ted.europa.eu/sk/notice/16358-2026/pdf",
+      "SLV": "https://ted.europa.eu/sl/notice/16358-2026/pdf",
+      "FIN": "https://ted.europa.eu/fi/notice/16358-2026/pdf",
+      "SWE": "https://ted.europa.eu/sv/notice/16358-2026/pdf"
+    },
+    "pdfs": {
+      "DEU": "https://ted.europa.eu/de/notice/16358-2026/pdfs"
+    },
+    "html": {
+      "BUL": "https://ted.europa.eu/bg/notice/-/detail/16358-2026",
+      "SPA": "https://ted.europa.eu/es/notice/-/detail/16358-2026",
+      "CES": "https://ted.europa.eu/cs/notice/-/detail/16358-2026",
+      "DAN": "https://ted.europa.eu/da/notice/-/detail/16358-2026",
+      "DEU": "https://ted.europa.eu/de/notice/-/detail/16358-2026",
+      "EST": "https://ted.europa.eu/et/notice/-/detail/16358-2026",
+      "ELL": "https://ted.europa.eu/el/notice/-/detail/16358-2026",
+      "ENG": "https://ted.europa.eu/en/notice/-/detail/16358-2026",
+      "FRA": "https://ted.europa.eu/fr/notice/-/detail/16358-2026",
+      "GLE": "https://ted.europa.eu/ga/notice/-/detail/16358-2026",
+      "HRV": "https://ted.europa.eu/hr/notice/-/detail/16358-2026",
+      "ITA": "https://ted.europa.eu/it/notice/-/detail/16358-2026",
+      "LAV": "https://ted.europa.eu/lv/notice/-/detail/16358-2026",
+      "LIT": "https://ted.europa.eu/lt/notice/-/detail/16358-2026",
+      "HUN": "https://ted.europa.eu/hu/notice/-/detail/16358-2026",
+      "MLT": "https://ted.europa.eu/mt/notice/-/detail/16358-2026",
+      "NLD": "https://ted.europa.eu/nl/notice/-/detail/16358-2026",
+      "POL": "https://ted.europa.eu/pl/notice/-/detail/16358-2026",
+      "POR": "https://ted.europa.eu/pt/notice/-/detail/16358-2026",
+      "RON": "https://ted.europa.eu/ro/notice/-/detail/16358-2026",
+      "SLK": "https://ted.europa.eu/sk/notice/-/detail/16358-2026",
+      "SLV": "https://ted.europa.eu/sl/notice/-/detail/16358-2026",
+      "FIN": "https://ted.europa.eu/fi/notice/-/detail/16358-2026",
+      "SWE": "https://ted.europa.eu/sv/notice/-/detail/16358-2026"
+    },
+    "htmlDirect": {
+      "BUL": "https://ted.europa.eu/bg/notice/16358-2026/html",
+      "SPA": "https://ted.europa.eu/es/notice/16358-2026/html",
+      "CES": "https://ted.europa.eu/cs/notice/16358-2026/html",
+      "DAN": "https://ted.europa.eu/da/notice/16358-2026/html",
+      "DEU": "https://ted.europa.eu/de/notice/16358-2026/html",
+      "EST": "https://ted.europa.eu/et/notice/16358-2026/html",
+      "ELL": "https://ted.europa.eu/el/notice/16358-2026/html",
+      "ENG": "https://ted.europa.eu/en/notice/16358-2026/html",
+      "FRA": "https://ted.europa.eu/fr/notice/16358-2026/html",
+      "GLE": "https://ted.europa.eu/ga/notice/16358-2026/html",
+      "HRV": "https://ted.europa.eu/hr/notice/16358-2026/html",
+      "ITA": "https://ted.europa.eu/it/notice/16358-2026/html",
+      "LAV": "https://ted.europa.eu/lv/notice/16358-2026/html",
+      "LIT": "https://ted.europa.eu/lt/notice/16358-2026/html",
+      "HUN": "https://ted.europa.eu/hu/notice/16358-2026/html",
+      "MLT": "https://ted.europa.eu/mt/notice/16358-2026/html",
+      "NLD": "https://ted.europa.eu/nl/notice/16358-2026/html",
+      "POL": "https://ted.europa.eu/pl/notice/16358-2026/html",
+      "POR": "https://ted.europa.eu/pt/notice/16358-2026/html",
+      "RON": "https://ted.europa.eu/ro/notice/16358-2026/html",
+      "SLK": "https://ted.europa.eu/sk/notice/16358-2026/html",
+      "SLV": "https://ted.europa.eu/sl/notice/16358-2026/html",
+      "FIN": "https://ted.europa.eu/fi/notice/16358-2026/html",
+      "SWE": "https://ted.europa.eu/sv/notice/16358-2026/html"
+    }
+  },
+  "winner-name": {
+    "deu": [
+      "Furtner+Ammer KG",
+      "Rosenbauer Deutschland GmbH",
+      "Kilian Fire & Safety GmbH & Co. KG",
+      "RollCon GmbH",
+      "Gstöttl Brandschutz GmbH"
+    ]
+  },
+  "notice-title": {
+    "hun": "Németország – Tűzoltójárművek – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "lav": "Vācija – Ugunsdzēsības transportlīdzekļi – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "swe": "Tyskland – Brandfordon – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "gle": "An Ghearmáin – Firefighting vehicles – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "ell": "Γερμανία – Πυροσβεστικά οχήματα – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "spa": "Alemania – Vehículos de extinción de incendios – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "est": "Saksamaa – Tuletõrjeautod – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "nld": "Duitsland – Brandbluswagens – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "fin": "Saksa – Paloautot – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "pol": "Niemcy – Wozy strażackie – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "hrv": "Njemačka – Vatrogasna vozila – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "ces": "Německo – Hasičská vozidla – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "dan": "Tyskland – Brandkøretøjer – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "ron": "Germania – Vehicule de pompieri – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "por": "Alemanha – Veículos de combate a incêndios – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "slk": "Nemecko – Požiarnické vozidlá – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "fra": "Allemagne – Véhicules de lutte contre l'incendie – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "mlt": "Il-Ġermanja – Vetturi għat-tifi tan-nar – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "deu": "Deutschland – Feuerwehrfahrzeuge – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "lit": "Vokietija – Ugniagesių automobiliai – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "ita": "Germania – Veicoli di lotta antincendio – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "bul": "Гepмaния – Пожарни коли – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "slv": "Nemčija – Gasilska vozila – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg",
+    "eng": "Germany – Firefighting vehicles – Lieferung eines Tragkraftspritzenfahrzeug Logistik - TSF-L für die Gemeinde Wiesent, Lkr. Regensburg"
+  },
+  "result-value-cur-notice": "EUR",
+  "buyer-city": {
+    "mul": [
+      "Wiesent"
+    ]
+  },
+  "form-type": "result",
+  "description-proc": {
+    "deu": "Lieferung eines Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration mit Beladung, Rollcontainer und PFPN in 5 Losen wobei die Lose Fahrgestell und Aufbau gemeinsam anzubieten sind."
+  }
+}

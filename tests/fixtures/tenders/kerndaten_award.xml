@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KD_8_2_Z1 xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.brz.gv.at/eproc/kd/v1_7_4">
+    <CONTRACTING_BODY>
+        <ADDRESS_CONTRACTING_BODY>
+            <OFFICIALNAME>Dachverband der Sozialversicherungsträger</OFFICIALNAME>
+            <NATIONALID>9110010357474</NATIONALID>
+            <DOMAIN>Federal</DOMAIN>
+        </ADDRESS_CONTRACTING_BODY>
+    </CONTRACTING_BODY>
+    <OBJECT_CONTRACT>
+        <TITLE><P>Durchführung der Studie: &quot;Prognose der Versicherten, Arbeitslosigkeit und der versicherungspflichtigen Lohnsumme der ÖGK nach Bundesländern sowie BVAEB und der Versicherten der SVS in den Jahren 2026 und 2027&quot;</P></TITLE>
+        <REFERENCE_NUMBER>Ausgangsbrief - 2026/16035</REFERENCE_NUMBER>
+        <CPV_MAIN>
+            <CPV_CODE CODE="73000000"/>
+        </CPV_MAIN>
+        <TYPE_CONTRACT CTYPE="SERVICES"/>
+        <SHORT_DESCR><P>Prognose der Versicherten, der Arbeitslosigkeit und der versicherungspflichtigen Lohnsumme der ÖGK nach Bundesländern sowie der BVAEB und der Versicherten der SVS für die Jahre 2026 und 2027</P></SHORT_DESCR>
+        <OBJECT_DESCR>
+            <DURATION TYPE="MONTH">24</DURATION>
+        </OBJECT_DESCR>
+    </OBJECT_CONTRACT>
+    <PROCEDURE>
+        <PT_DIRECT/>
+    </PROCEDURE>
+    <AWARD_CONTRACT>
+        <AWARDED_CONTRACT>
+            <DATE_CONCLUSION_CONTRACT>2026-02-03</DATE_CONCLUSION_CONTRACT>
+            <NB_TENDERS_RECEIVED>1</NB_TENDERS_RECEIVED>
+            <NB_SME_CONTRACTOR>0</NB_SME_CONTRACTOR>
+            <CONTRACTOR>
+                <ADDRESS_CONTRACTOR>
+                    <OFFICIALNAME>WIFO - Österreichisches Institut für Wirtschaftsforschung</OFFICIALNAME>
+                    <NATIONALID>736143287</NATIONALID>
+                </ADDRESS_CONTRACTOR>
+            </CONTRACTOR>
+            <VAL_TOTAL CURRENCY="EUR">61374.0</VAL_TOTAL>
+        </AWARDED_CONTRACT>
+    </AWARD_CONTRACT>
+    <ADDITIONAL_CORE_DATA>
+        <BELOWTHRESHOLD/>
+    </ADDITIONAL_CORE_DATA>
+</KD_8_2_Z1>

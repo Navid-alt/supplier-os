@@ -1,0 +1,226 @@
+{
+  "deadline-receipt-tender-date-lot": [
+    "2026-12-31Z"
+  ],
+  "title-proc": {
+    "eng": "rescEU - EMT Field Hospitals"
+  },
+  "notice-type": "cn-standard",
+  "publication-number": "511657-2025",
+  "estimated-value-lot": [
+    "70500000"
+  ],
+  "framework-agreement-lot": [
+    "none"
+  ],
+  "estimated-value-cur-lot": [
+    "EUR"
+  ],
+  "procedure-identifier": "dc27b284-325e-46b4-a7c5-113ce46ef525",
+  "estimated-value-cur-proc": "EUR",
+  "buyer-country": [
+    "DEU"
+  ],
+  "procedure-type": "open",
+  "deadline-receipt-tender-time-lot": [
+    "11:00:00Z"
+  ],
+  "classification-cpv": [
+    "44211300",
+    "24955000",
+    "30200000",
+    "31120000",
+    "32000000",
+    "33100000",
+    "33169400",
+    "33192000",
+    "33192120",
+    "33790000",
+    "33949000",
+    "34114121",
+    "34144000",
+    "34144200",
+    "34221000",
+    "37520000",
+    "39141000",
+    "39180000",
+    "39522530",
+    "39715200",
+    "39717200",
+    "42122500",
+    "42415110",
+    "42418940",
+    "42520000",
+    "42996600",
+    "44211400",
+    "44421700",
+    "44614300",
+    "44617000",
+    "44618100",
+    "44619500",
+    "44211300",
+    "24955000",
+    "30200000",
+    "31120000",
+    "32000000",
+    "33100000",
+    "33169400",
+    "33192000",
+    "33192120",
+    "33790000",
+    "33949000",
+    "34114121",
+    "34144000",
+    "34144200",
+    "34221000",
+    "37520000",
+    "39141000",
+    "39180000",
+    "39522530",
+    "39715200",
+    "39717200",
+    "42122500",
+    "42415110",
+    "42418940",
+    "42520000",
+    "42996600",
+    "44211400",
+    "44421700",
+    "44614300",
+    "44617000",
+    "44618100",
+    "44619500"
+  ],
+  "contract-nature": [
+    "supplies",
+    "supplies"
+  ],
+  "publication-date": "2025-08-05+02:00",
+  "buyer-name": {
+    "eng": [
+      "Johanniter Unfall Hilfe e.V."
+    ]
+  },
+  "estimated-value-proc": "70500000",
+  "links": {
+    "xml": {
+      "MUL": "https://ted.europa.eu/en/notice/511657-2025/xml"
+    },
+    "pdf": {
+      "BUL": "https://ted.europa.eu/bg/notice/511657-2025/pdf",
+      "SPA": "https://ted.europa.eu/es/notice/511657-2025/pdf",
+      "CES": "https://ted.europa.eu/cs/notice/511657-2025/pdf",
+      "DAN": "https://ted.europa.eu/da/notice/511657-2025/pdf",
+      "DEU": "https://ted.europa.eu/de/notice/511657-2025/pdf",
+      "EST": "https://ted.europa.eu/et/notice/511657-2025/pdf",
+      "ELL": "https://ted.europa.eu/el/notice/511657-2025/pdf",
+      "ENG": "https://ted.europa.eu/en/notice/511657-2025/pdf",
+      "FRA": "https://ted.europa.eu/fr/notice/511657-2025/pdf",
+      "GLE": "https://ted.europa.eu/ga/notice/511657-2025/pdf",
+      "HRV": "https://ted.europa.eu/hr/notice/511657-2025/pdf",
+      "ITA": "https://ted.europa.eu/it/notice/511657-2025/pdf",
+      "LAV": "https://ted.europa.eu/lv/notice/511657-2025/pdf",
+      "LIT": "https://ted.europa.eu/lt/notice/511657-2025/pdf",
+      "HUN": "https://ted.europa.eu/hu/notice/511657-2025/pdf",
+      "MLT": "https://ted.europa.eu/mt/notice/511657-2025/pdf",
+      "NLD": "https://ted.europa.eu/nl/notice/511657-2025/pdf",
+      "POL": "https://ted.europa.eu/pl/notice/511657-2025/pdf",
+      "POR": "https://ted.europa.eu/pt/notice/511657-2025/pdf",
+      "RON": "https://ted.europa.eu/ro/notice/511657-2025/pdf",
+      "SLK": "https://ted.europa.eu/sk/notice/511657-2025/pdf",
+      "SLV": "https://ted.europa.eu/sl/notice/511657-2025/pdf",
+      "FIN": "https://ted.europa.eu/fi/notice/511657-2025/pdf",
+      "SWE": "https://ted.europa.eu/sv/notice/511657-2025/pdf"
+    },
+    "pdfs": {
+      "ENG": "https://ted.europa.eu/en/notice/511657-2025/pdfs"
+    },
+    "html": {
+      "BUL": "https://ted.europa.eu/bg/notice/-/detail/511657-2025",
+      "SPA": "https://ted.europa.eu/es/notice/-/detail/511657-2025",
+      "CES": "https://ted.europa.eu/cs/notice/-/detail/511657-2025",
+      "DAN": "https://ted.europa.eu/da/notice/-/detail/511657-2025",
+      "DEU": "https://ted.europa.eu/de/notice/-/detail/511657-2025",
+      "EST": "https://ted.europa.eu/et/notice/-/detail/511657-2025",
+      "ELL": "https://ted.europa.eu/el/notice/-/detail/511657-2025",
+      "ENG": "https://ted.europa.eu/en/notice/-/detail/511657-2025",
+      "FRA": "https://ted.europa.eu/fr/notice/-/detail/511657-2025",
+      "GLE": "https://ted.europa.eu/ga/notice/-/detail/511657-2025",
+      "HRV": "https://ted.europa.eu/hr/notice/-/detail/511657-2025",
+      "ITA": "https://ted.europa.eu/it/notice/-/detail/511657-2025",
+      "LAV": "https://ted.europa.eu/lv/notice/-/detail/511657-2025",
+      "LIT": "https://ted.europa.eu/lt/notice/-/detail/511657-2025",
+      "HUN": "https://ted.europa.eu/hu/notice/-/detail/511657-2025",
+      "MLT": "https://ted.europa.eu/mt/notice/-/detail/511657-2025",
+      "NLD": "https://ted.europa.eu/nl/notice/-/detail/511657-2025",
+      "POL": "https://ted.europa.eu/pl/notice/-/detail/511657-2025",
+      "POR": "https://ted.europa.eu/pt/notice/-/detail/511657-2025",
+      "RON": "https://ted.europa.eu/ro/notice/-/detail/511657-2025",
+      "SLK": "https://ted.europa.eu/sk/notice/-/detail/511657-2025",
+      "SLV": "https://ted.europa.eu/sl/notice/-/detail/511657-2025",
+      "FIN": "https://ted.europa.eu/fi/notice/-/detail/511657-2025",
+      "SWE": "https://ted.europa.eu/sv/notice/-/detail/511657-2025"
+    },
+    "htmlDirect": {
+      "BUL": "https://ted.europa.eu/bg/notice/511657-2025/html",
+      "SPA": "https://ted.europa.eu/es/notice/511657-2025/html",
+      "CES": "https://ted.europa.eu/cs/notice/511657-2025/html",
+      "DAN": "https://ted.europa.eu/da/notice/511657-2025/html",
+      "DEU": "https://ted.europa.eu/de/notice/511657-2025/html",
+      "EST": "https://ted.europa.eu/et/notice/511657-2025/html",
+      "ELL": "https://ted.europa.eu/el/notice/511657-2025/html",
+      "ENG": "https://ted.europa.eu/en/notice/511657-2025/html",
+      "FRA": "https://ted.europa.eu/fr/notice/511657-2025/html",
+      "GLE": "https://ted.europa.eu/ga/notice/511657-2025/html",
+      "HRV": "https://ted.europa.eu/hr/notice/511657-2025/html",
+      "ITA": "https://ted.europa.eu/it/notice/511657-2025/html",
+      "LAV": "https://ted.europa.eu/lv/notice/511657-2025/html",
+      "LIT": "https://ted.europa.eu/lt/notice/511657-2025/html",
+      "HUN": "https://ted.europa.eu/hu/notice/511657-2025/html",
+      "MLT": "https://ted.europa.eu/mt/notice/511657-2025/html",
+      "NLD": "https://ted.europa.eu/nl/notice/511657-2025/html",
+      "POL": "https://ted.europa.eu/pl/notice/511657-2025/html",
+      "POR": "https://ted.europa.eu/pt/notice/511657-2025/html",
+      "RON": "https://ted.europa.eu/ro/notice/511657-2025/html",
+      "SLK": "https://ted.europa.eu/sk/notice/511657-2025/html",
+      "SLV": "https://ted.europa.eu/sl/notice/511657-2025/html",
+      "FIN": "https://ted.europa.eu/fi/notice/511657-2025/html",
+      "SWE": "https://ted.europa.eu/sv/notice/511657-2025/html"
+    }
+  },
+  "notice-title": {
+    "hun": "Németország – Tábori kórházak – rescEU - EMT Field Hospitals",
+    "lav": "Vācija – Lauka hospitālis – rescEU - EMT Field Hospitals",
+    "swe": "Tyskland – Fältsjukhus – rescEU - EMT Field Hospitals",
+    "gle": "An Ghearmáin – Field hospital – rescEU - EMT Field Hospitals",
+    "ell": "Γερμανία – Νοσοκομείο εκστρατείας – rescEU - EMT Field Hospitals",
+    "spa": "Alemania – Hospital de campaña – rescEU - EMT Field Hospitals",
+    "est": "Saksamaa – Välihaiglad – rescEU - EMT Field Hospitals",
+    "nld": "Duitsland – Veldhospitaal – rescEU - EMT Field Hospitals",
+    "fin": "Saksa – Kenttäsairaalat – rescEU - EMT Field Hospitals",
+    "pol": "Niemcy – Szpital polowy – rescEU - EMT Field Hospitals",
+    "hrv": "Njemačka – Poljska bolnica – rescEU - EMT Field Hospitals",
+    "ces": "Německo – Polní nemocnice – rescEU - EMT Field Hospitals",
+    "dan": "Tyskland – Felthospital – rescEU - EMT Field Hospitals",
+    "ron": "Germania – Spitale de campanie – rescEU - EMT Field Hospitals",
+    "por": "Alemanha – Hospital de campanha – rescEU - EMT Field Hospitals",
+    "slk": "Nemecko – Poľné nemocnice – rescEU - EMT Field Hospitals",
+    "fra": "Allemagne – Hôpital de campagne – rescEU - EMT Field Hospitals",
+    "mlt": "Il-Ġermanja – Sptar ta' l-emerġenża – rescEU - EMT Field Hospitals",
+    "deu": "Deutschland – Feldlazarett – rescEU - EMT Field Hospitals",
+    "lit": "Vokietija – Lauko ligoninė – rescEU - EMT Field Hospitals",
+    "ita": "Germania – Ospedale da campo – rescEU - EMT Field Hospitals",
+    "bul": "Гepмaния – Полева болница – rescEU - EMT Field Hospitals",
+    "slv": "Nemčija – Poljske bolnišnice – rescEU - EMT Field Hospitals",
+    "eng": "Germany – Field hospital – rescEU - EMT Field Hospitals"
+  },
+  "buyer-city": {
+    "mul": [
+      "Frankfurt am Main"
+    ]
+  },
+  "form-type": "competition",
+  "description-proc": {
+    "eng": "The rescEU Emergency Medical Teams (EMT) project is an initiative under the Union Civil Protection Mechanism aimed at strengthening Europe’s capacity to respond to medical emergencies. Eight countries — Belgium, France, Germany, Italy, Luxembourg, Portugal, Romania, and Türkiye — are collaborating to establish and maintain 21 specialised medical teams. The project runs from December 2022 to September 2026. Building on the experience of the European Modular Field Hospital (EUMFH) project, the goal is to ensure that all teams are equipped with interoperable and reliable equipment, enabling both joint operations and individual deployments. A key component of the project is the procurement of equipment and supporting infrastructure necessary to make the capacities operational. This includes not only medical equipment, but also a wide range of related items such as logistics, communication, and technical support systems. The procurement is carried out jointly by the participating countries, with the goal of ensuring harmonisation, cost-efficiency, and maximum interoperability. The procurement procedures are carried out on the Mercell Tendering Platform based on the Dynamic Purchaseing Procdure (DPS).  Interested economic operators are invited to submitt their electronic applications for the relevant categories during the duration of the Dynamic Purchasing System. The contracting authority (Johanniter) may extend the duration of the Dynamic Purchasing System for 6 month. The full compliance with the procedure conditions is required. Questions e.g. about the conditions or participation have to be submitted by the economic operators exclusively in the section \"Applicant Questions\". Questions about the platform use have to be raised with a ticket under Mercell Support Page or by phone -+49 6131 6338918 . The Dynamic Purchasing System comprises 18 categories: 1. Tents, Mobile Shelters and Associated Equipment for Civil Protection and Emergency Response 2. Medical Equipment and Specialized Systems for Field Hospitals and Emergency Medical Response Units 3. Oxygen Supply Systems and Related Equipment for Field Medical and Emergency Response Operations 4. Ambulances for Patient Transport in Field and Emergency Response Settings 5. Special Purpose Vehicles for Civil Protection and Field Operations 6. Logistics Equipment for Handling, Packaging, Storage and Field Transport, including Forklifts and Lifting Devices for Emergency Operations 7. Heating, Ventilation and Air Conditioning (HVAC) Equipment for Deployable Units and Emergency Response 8. Waste Management & Cleaning 9. WASH Supplies for Disaster Relief and Field Hospitals – Water Treatment, Sanitation, Hygiene 10. Electrical Power Solutions for Field Deployments and Emergency Settings – Custom and Ready-Made Generators, Storage Systems and Accessories 11. Mobile Laboratory Units for Field Diagnostics and Emergency Response 12. Furniture & Fixtures 13. Personal Protective Equipment (PPE) & Staff Clothing 14. Communication & IT Equipment 15. Kitchen Supplies 16. Safety & Emergency Equipment 17. Miscellaneous Supplies & Tools 18. Temporary Storage & Infrastructure Containers"
+  }
+}

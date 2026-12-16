@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<KD_8_1_Z2 xmlns="http://www.brz.gv.at/eproc/kd/v1_7_4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.brz.gv.at/eproc/kd/v1_7_4 eproc/kd/v1_7_4/kd-8-1-z2.xsd">
+	<CONTRACTING_BODY>
+		<ADDRESS_CONTRACTING_BODY>
+			<OFFICIALNAME>Paris Lodron Universität Salzburg, Abteilung Gebäude, Technik, Ressourcen</OFFICIALNAME>
+			<NATIONALID>9110003876500</NATIONALID>
+			<PHONE>+43 6628044-2153</PHONE>
+			<E_MAIL>ausschreibung@plus.ac.at</E_MAIL>
+		</ADDRESS_CONTRACTING_BODY>
+		
+		
+		<DOCUMENT_FULL/>
+		<URL_DOCUMENT>https://evergabe.at/NetServer/TenderingProcedureDetails?function=_Details&amp;TenderOID=54321-Tender-19fa2f63e4a-4f5f82f78c2cbe17</URL_DOCUMENT>
+		
+		
+        <URL_PARTICIPATION>https://evergabe.at/</URL_PARTICIPATION>
+    	
+	</CONTRACTING_BODY>
+	
+	<OBJECT_CONTRACT>
+		<TITLE><P>Multimodales IR- und Raman-Spektroskopiesystem</P></TITLE>
+		<REFERENCE_NUMBER>S40.006/2a-2026</REFERENCE_NUMBER>				
+		<CPV_MAIN>
+			<CPV_CODE CODE="38510000"/>
+		</CPV_MAIN>
+		<TYPE_CONTRACT CTYPE="SUPPLIES"/>
+		<SHORT_DESCR><P>Die Lieferung, Installation und Inbetriebnahme eines Multimodales IR- und Raman-Spektroskopie-Systems einschließlich sämtlicher für den Betrieb erforderlicher Hardware-, Software- und Infrastrukturkomponenten.</P></SHORT_DESCR>
+		<NO_LOT_DIVISION/>
+						
+		<OBJECT_DESCR>		
+			
+			<CPV_ADDITIONAL>
+				<CPV_CODE CODE="38433000"/>
+			</CPV_ADDITIONAL>
+			
+			<NUTS CODE="AT"/>
+			
+			<MAIN_SITE><P></P></MAIN_SITE>		
+						
+			
+			
+		</OBJECT_DESCR>
+	</OBJECT_CONTRACT>
+	<LEFTI>
+		
+		
+		
+		
+	</LEFTI>
+	<PROCEDURE>
+		
+		
+		<PT_OPEN/>
+		
+		
+			
+					
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<DATETIME_RECEIPT_TENDERS>2026-08-18T10:00:00</DATETIME_RECEIPT_TENDERS>
+		
+				
+	</PROCEDURE>
+	<COMPLEMENTARY_INFO>
+		
+	</COMPLEMENTARY_INFO>
+	<ADDITIONAL_CORE_DATA>
+		<URL_REVOCATION></URL_REVOCATION>
+		
+		<URL_REVOCATION_STATEMENT></URL_REVOCATION_STATEMENT>
+		<DATE_FIRST_PUBLICATION>2026-07-28</DATE_FIRST_PUBLICATION>
+		<DATETIME_LAST_CHANGE>2026-07-27T13:09:00</DATETIME_LAST_CHANGE>
+	</ADDITIONAL_CORE_DATA>
+</KD_8_1_Z2>
