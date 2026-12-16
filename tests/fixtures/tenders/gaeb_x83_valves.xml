@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA83/3.2">
+  <Award>
+    <BoQ>
+      <BoQBody>
+        <BoQCtgy RNoPart="01">
+          <LblTx><p><span>Absperrarmaturen Trinkwassernetz</span></p></LblTx>
+          <BoQBody>
+            <Itemlist>
+              <Item RNoPart="0010">
+                <Qty>40</Qty>
+                <QU>St</QU>
+                <Description>
+                  <CompleteText>
+                    <OutlineText><OutlTxt><TextOutlTxt><span>Absperrschieber DN100 PN16 weichdichtend</span></TextOutlTxt></OutlTxt></OutlineText>
+                    <DetailTxt><Text><div><span>Absperrschieber nach EN 1074-1/-2, weichdichtend, Gehäuse aus Sphäroguss EN-JS1030, mit Flanschen nach EN 1092-2, Baulänge F4.</span></div></Text></DetailTxt>
+                  </CompleteText>
+                </Description>
+              </Item>
+              <Item RNoPart="0020">
+                <Qty>12</Qty>
+                <QU>St</QU>
+                <Description>
+                  <CompleteText>
+                    <OutlineText><OutlTxt><TextOutlTxt><span>Rückschlagventil DN65 PN16, 1.4408</span></TextOutlTxt></OutlTxt></OutlineText>
+                    <DetailTxt><Text><div><span>Rückschlagventil in Zwischenflanschausführung, Gehäuse Edelstahl 1.4408, Medium Trinkwasser.</span></div></Text></DetailTxt>
+                  </CompleteText>
+                </Description>
+              </Item>
+              <Item RNoPart="0030">
+                <Qty>6</Qty>
+                <QU>St</QU>
+                <Description>
+                  <CompleteText>
+                    <OutlineText><OutlTxt><TextOutlTxt><span>Unterflurhydrant DN80 nach DIN-EN 14339</span></TextOutlTxt></OutlTxt></OutlineText>
+                    <DetailTxt><Text><div><span>Unterflurhydrant mit Fallmantel, Anschluss über Klauenkupplung.</span></div></Text></DetailTxt>
+                  </CompleteText>
+                </Description>
+              </Item>
+            </Itemlist>
+          </BoQBody>
+        </BoQCtgy>
+      </BoQBody>
+    </BoQ>
+  </Award>
+</GAEB>

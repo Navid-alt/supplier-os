@@ -1,0 +1,46 @@
+<ns0:KD_8_1_Z1 xmlns:ns0="http://www.brz.gv.at/eproc/kd/2018/12">
+  <ns0:NOTICE />
+  <ns0:CONTRACTING_BODY>
+    <ns0:ADDRESS_CONTRACTING_BODY>
+      <ns0:OFFICIALNAME>Netz Niederösterreich GmbH</ns0:OFFICIALNAME>
+      <ns0:NATIONALID>FN 268133 p</ns0:NATIONALID>
+    </ns0:ADDRESS_CONTRACTING_BODY>
+    <ns0:DOCUMENT_FULL />
+    <ns0:URL_DOCUMENT>https://beschaffung.evn.at</ns0:URL_DOCUMENT>
+    <ns0:URL_PARTICIPATION>https://beschaffung.evn.at</ns0:URL_PARTICIPATION>
+  </ns0:CONTRACTING_BODY>
+  <ns0:OBJECT_CONTRACT>
+    <ns0:TITLE>
+      <ns0:P>Prüfsystem Lieferung Rohre aus Polyethylen PE 100 für erdverlegte Gasleitungen DA 32 bis DA 225</ns0:P>
+    </ns0:TITLE>
+    <ns0:REFERENCE_NUMBER>APO-2011040001</ns0:REFERENCE_NUMBER>
+    <ns0:CPV_MAIN>
+      <ns0:CPV_CODE CODE="44160000" />
+    </ns0:CPV_MAIN>
+    <ns0:TYPE_CONTRACT CTYPE="SUPPLIES" />
+    <ns0:SHORT_DESCR>
+      <ns0:P>Prüfsystem Lieferung Rohre aus Polyethylen PE 100 für erdverlegte Gasleitungen DA 32 bis DA 225</ns0:P>
+    </ns0:SHORT_DESCR>
+    <ns0:NO_LOT_DIVISION />
+    <ns0:OBJECT_DESCR>
+      <ns0:NUTS CODE="AT1" />
+      <ns0:DATE_START>2020-11-13</ns0:DATE_START>
+      <ns0:DATE_END>2059-11-13</ns0:DATE_END>
+    </ns0:OBJECT_DESCR>
+  </ns0:OBJECT_CONTRACT>
+  <ns0:LEFTI />
+  <ns0:PROCEDURE>
+    <ns0:PT_COMPETITIVE_NEGOTIATION />
+    <ns0:FRAMEWORK>
+      <ns0:SEVERAL_OPERATORS />
+    </ns0:FRAMEWORK>
+    <ns0:DATETIME_RECEIPT_TENDERS>2059-11-13T09:00:00</ns0:DATETIME_RECEIPT_TENDERS>
+  </ns0:PROCEDURE>
+  <ns0:COMPLEMENTARY_INFO>
+    <ns0:DATE_DISPATCH_NOTICE>2020-11-13</ns0:DATE_DISPATCH_NOTICE>
+  </ns0:COMPLEMENTARY_INFO>
+  <ns0:ADDITIONAL_CORE_DATA>
+    <ns0:DATE_FIRST_PUBLICATION>2020-11-13</ns0:DATE_FIRST_PUBLICATION>
+    <ns0:DATETIME_LAST_CHANGE>2020-11-13T10:11:37.0849971+01:00</ns0:DATETIME_LAST_CHANGE>
+  </ns0:ADDITIONAL_CORE_DATA>
+</ns0:KD_8_1_Z1>
