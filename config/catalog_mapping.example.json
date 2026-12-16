@@ -1,0 +1,34 @@
+{
+  "_kommentar": "Spalten-Mapping fuer python -m scripts.import_catalog <export.csv|.xlsx> --mapping <diese Datei>. Kopieren, Spaltennamen an den ERP-Export anpassen. Links das Zielfeld, rechts die Spaltenueberschrift in der Datei. Nur article_no und name sind Pflicht; nicht vorhandene Spalten einfach weglassen.",
+  "source_label": "ERP-Artikelstamm (DEMO)",
+  "delimiter": ";",
+  "encoding": "auto",
+  "decimal": ",",
+  "header_row": 1,
+  "sheet": null,
+  "columns": {
+    "article_no": "Artikelnummer",
+    "name": "Bezeichnung",
+    "description": "Langtext",
+    "list_price": "Listenpreis",
+    "cost_price": "EK-Preis",
+    "unit": "ME",
+    "price_unit": "PE",
+    "rabattgruppe": "Rabattgruppe",
+    "family": "Warengruppe",
+    "dn": "DN",
+    "pn": "PN",
+    "werkstoff": "Werkstoff",
+    "anschluss": "Anschluss",
+    "t_max": "T-max"
+  },
+  "_kommentar_t_max": "Optional: maximale Betriebstemperatur in Grad C ('120', '120 °C', 'max. 120 °C'). Ohne T-max kann eine Position mit Temperaturangabe den Artikel nie automatisch zuordnen.",
+  "_kommentar_price_units": "Preiseinheit: Wert in der PE-Spalte -> fuer wie viele Stueck der Preis gilt. Unbekannte Werte bleiben unbepreist (nie geraten).",
+  "price_units": {"": 1, "1": 1, "10": 10, "100": 100, "1000": 1000},
+  "_kommentar_family_values": "Optional: ERP-Warengruppen-Codes -> Produktfamilie. Ohne Eintrag wird der Spaltentext mit dem gemeinsamen Familien-Vokabular gelesen.",
+  "family_values": {
+    "AK": "absperrklappe",
+    "KH": "kugelhahn",
+    "RV": "rueckschlagventil"
+  }
+}

@@ -1,0 +1,58 @@
+# DEV overrides — loaded AUTOMATICALLY by bare `docker compose up`,
+# NEVER by the prod invocation (which names its files with -f). This is
+# where every dev convenience lives, so the base file stays prod-safe
+# (S7 review find: compose UNIONs list fields — an overlay cannot
+# remove a port or bind mount, so the base must never carry them).
+#
+# Every published port is bound to LOOPBACK only (IPv4 and IPv6 — on
+# Windows `localhost` resolves to ::1 first, and a refused ::1 costs
+# every host client a 2-second connect). A port without a host IP
+# listens on every interface: on a hotel or trade-fair Wi-Fi anyone
+# could reach the password-less Redis — RQ unpickles job payloads, so
+# that is code execution in the worker (SECRET_KEY, mail and LLM
+# credentials, the bind-mounted source) — and Postgres with its dev
+# password. The demo launcher refuses any non-loopback port
+# (scripts/windows/start_demo.ps1).
+services:
+  db:
+    ports:
+      # override DB_PORT in .env if the host runs a native Postgres
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+      - "[::1]:${DB_PORT:-5432}:5432"
+
+  redis:
+    ports:
+      # host-side pytest/CLIs need it (tests use db index 15, see
+      # tests/conftest.py); an unpublished port hangs host clients
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+      - "[::1]:${REDIS_PORT:-6379}:6379"
+
+  api:
+    build:
+      context: .
+      target: dev   # test tooling included
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "[::1]:8000:8000"
+    volumes:
+      - .:/code
+      # bind mount: host CLIs and the container see the SAME files
+      # (the three-store split cost real debugging time, S7e)
+      - ./raw_store:/data/raw
+
+  worker:
+    build:
+      context: .
+      target: dev
+    volumes:
+      - .:/code
+      - ./raw_store:/data/raw
+
+  worker-tenders:
+    build:
+      context: .
+      target: dev
+    volumes:
+      - .:/code
+      - ./raw_store:/data/raw

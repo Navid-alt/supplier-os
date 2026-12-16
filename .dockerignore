@@ -1,0 +1,29 @@
+# Keep secrets, local tooling, and local scratch artifacts out of the build context.
+.git
+.env
+.venv
+.venv-video
+.claude
+CLAUDE.md
+HANDOFF*.md
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+db_data
+# Runtime data and local-only inputs never belong in the image (the
+# containers mount the raw store and the evidence store as volumes) — a
+# dev box's raw store alone is tens of thousands of files.
+raw_store
+backups
+evidence
+ui/node_modules
+_ari_datanorm*
+_ksb_datanorm
+_ebro_datanorm
+_gaeb_samples
+DATANORM.*
+demo/.video_tmp
+demo/Supplier-OS-Pitch-Pack*
+*.mp4

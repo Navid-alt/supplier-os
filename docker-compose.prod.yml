@@ -1,0 +1,56 @@
+# Production overlay (S7b, restructured after the S7 review) — one
+# customer box:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# The BASE file is already prod-safe (no ports, no source bind, plain
+# build target) — dev conveniences live in docker-compose.override.yml,
+# which this explicit -f invocation does NOT load. This overlay only
+# ADDS the prod pieces: Caddy with automatic HTTPS in front (the only
+# published ports on the box are 80/443). scripts/deploy.sh asserts
+# the merged config exposes nothing else before going live.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    logging: *logging
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in .env}
+      ACME_EMAIL: ${ACME_EMAIL:?set ACME_EMAIL in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+
+  # Optional uptime monitor — starts only with the profile:
+  #   docker compose -f docker-compose.yml -f docker-compose.prod.yml \
+  #     --profile monitoring up -d
+  # Bound to the box's LOOPBACK only (reach it through an SSH tunnel:
+  # ssh -L 3001:127.0.0.1:3001 <box>); its admin UI never faces the
+  # internet. Monitor http://api:8000/health/ready from inside, and
+  # optionally the public https://DOMAIN/health/ready for the TLS path.
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    logging: *logging
+    profiles: ["monitoring"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - uptime_kuma_data:/app/data
+
+volumes:
+  caddy_data:
+  caddy_config:
+  uptime_kuma_data:

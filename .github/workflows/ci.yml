@@ -1,0 +1,81 @@
+name: ci
+
+on: [push, pull_request]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "ruff>=0.6,<1"
+      - name: lint (ruff)
+        run: ruff check app scripts tests evals
+
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: supplier
+          POSTGRES_PASSWORD: supplier_dev
+          POSTGRES_DB: supplier_os
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U supplier -d supplier_os"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+      # the Redis-backed tests (chain arming, readiness) skip without it;
+      # tests/conftest.py isolates them on db index 15 like on dev boxes.
+      # The postgres user above is a superuser, so the conftest can
+      # CREATE DATABASE supplier_os_test itself.
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg://supplier:supplier_dev@localhost:5432/supplier_os
+      REDIS_URL: redis://localhost:6379
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: OCR system packages (parsers)
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-deu
+      - run: pip install -r requirements-dev.txt
+      - name: typecheck (mypy)
+        run: mypy
+      - name: migrations apply cleanly
+        run: alembic upgrade head
+      - name: seed runs
+        run: python -m scripts.seed
+      - name: tests (incl. DB guard suite)
+        run: pytest -q
+      - name: eval harness self-test (replay-golden must score 100%)
+        run: |
+          python -m scripts.load_golden_cases
+          python -m evals.run extract --model reference --prompt-version 0 --replay golden | tee /tmp/eval.out
+          grep -q "OVERALL.*100%" /tmp/eval.out
+      - name: prompt packs require eval runs
+        run: python scripts/check_prompt_evals.py
+
+  ui:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ui
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: ui/package-lock.json
+      - run: npm ci
+      - name: unit tests (vitest)
+        run: npm test
+      - name: typecheck and build UI
+        run: npm run build

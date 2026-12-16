@@ -1,0 +1,153 @@
+# One customer = one instance of this file. No shared services, ever.
+#
+# THIS FILE IS PROD-SAFE BY CONSTRUCTION (S7 review find: compose
+# merges list fields by UNION, so an overlay can never remove a port
+# or a bind mount — `ports: []` removes nothing). All dev conveniences
+# (exposed ports, source bind mount, --reload, dev build target) live
+# in docker-compose.override.yml, which bare `docker compose up` loads
+# automatically and explicit `-f` invocations (the prod path) do NOT.
+
+# docker's json-file driver keeps container logs FOREVER by default — a
+# chatty worker fills the box's disk in months, and a full disk kills
+# the database first. Bounded per service: 5 x 10 MB.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  db:
+    logging: *logging
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: supplier
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-supplier_dev}
+      POSTGRES_DB: supplier_os
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supplier -d supplier_os"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    logging: *logging
+    image: redis:7-alpine
+    restart: unless-stopped
+    # appendonly + volume: the queue holds SCHEDULED jobs days in the
+    # future (follow-up touches, clarification expiry) — losing redis
+    # state on a container recreate would silently kill those chains.
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    logging: *logging
+    build:
+      context: .
+      target: base
+    restart: unless-stopped
+    # --proxy-headers: behind Caddy every request otherwise arrives with
+    # request.client.host = Caddy's container IP, which collapsed the
+    # login rate limiter's (email, IP) key to (email) — anyone who knew a
+    # reviewer's address could burn the 5-per-15-min budget and lock that
+    # reviewer out of their own magic link. Trusting X-Forwarded-For is
+    # safe HERE and only here: this file publishes no api port, so in the
+    # prod topology Caddy is the only client that can reach it. The dev
+    # override REPLACES this command (and does publish 8000), so a
+    # directly-reachable API never trusts the header.
+    command: >
+      uvicorn app.main:app --host 0.0.0.0 --port 8000
+      --proxy-headers --forwarded-allow-ips=*
+    env_file: .env
+    environment:
+      # inside the container the raw store is ALWAYS /data/raw —
+      # host-side CLIs use the .env value (dev: relative ./raw_store)
+      RAW_STORE_PATH: /data/raw
+      # and Redis is ALWAYS the compose service: a host-style REDIS_URL
+      # in .env (localhost) would leave the api unable to enqueue
+      REDIS_URL: redis://redis:6379
+    volumes:
+      - raw_store:/data/raw
+      - evidence_store:/code/evidence
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  worker:
+    logging: *logging
+    build:
+      context: .
+      target: base
+    restart: unless-stopped
+    # One worker container listens on all stage queues, in priority order.
+    # Scale later by splitting queues across containers — no code change needed.
+    # --with-scheduler is REQUIRED for delayed jobs (follow-up cadence,
+    # clarification expiry) — without it, scheduled work never fires.
+    # start_chains FIRST: every configured self-arming chain is re-armed
+    # on each container start (a lost or flushed Redis otherwise kills
+    # them silently); idempotent and lock-serialized, and a failure
+    # there never keeps the worker from starting.
+    # -c app.workers.rq_config: Sentry init in the worker parent (dormant
+    # without SENTRY_DSN).
+    command: >
+      sh -c "python -m scripts.start_chains
+      || echo 'WARNUNG: start_chains fehlgeschlagen - Worker startet trotzdem';
+      exec rq worker -c app.workers.rq_config --with-scheduler
+      --url redis://redis:6379
+      intake parsing extraction gap_check matching pricing drafting followup"
+    env_file: .env
+    environment:
+      RAW_STORE_PATH: /data/raw
+      REDIS_URL: redis://redis:6379
+    volumes:
+      - raw_store:/data/raw
+      - evidence_store:/code/evidence
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  # The tender radar's daily run (up to an hour) on its own worker: the
+  # pipeline worker above never listens on 'tenders', so customer-facing
+  # work (an approved clarification, a quote mail) never waits behind a
+  # poll. Its own --with-scheduler moves the radar's next-day re-arm.
+  # No start_chains here — the pipeline worker arms every chain.
+  worker-tenders:
+    logging: *logging
+    build:
+      context: .
+      target: base
+    restart: unless-stopped
+    command: >
+      rq worker -c app.workers.rq_config --with-scheduler
+      --url redis://redis:6379 tenders
+    env_file: .env
+    environment:
+      RAW_STORE_PATH: /data/raw
+      REDIS_URL: redis://redis:6379
+    volumes:
+      - raw_store:/data/raw
+      - evidence_store:/code/evidence
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  db_data:
+  raw_store:
+  redis_data:
+  evidence_store:

@@ -1,0 +1,12 @@
+{
+  "_doc": "Deterministic matcher exclusion rules. Copy to config/matching_rules.json (per deployment, gitignored) to activate; absent file = no rules. temperature_limits: each rule applies to catalog products whose product_family / attributes match EVERY 'when' condition (scalar or any-of list; a product with an unknown value is never claimed). max_c/min_c tighten the product's rating (the stricter of catalog and rule binds). A position whose stated Betriebstemperatur exceeds max_c lists the product as 'ausgeschlossen' with the rule's name — never chosen, never priced. Unknown keys fail loud.",
+  "_beispiel": [
+    {"name": "Messing-Kugelhähne max. 110 °C",
+     "when": {"product_family": "kugelhahn", "werkstoff": "CW617N"},
+     "max_c": 110},
+    {"name": "EPDM-Manschette max. 120 °C",
+     "when": {"product_family": "absperrklappe", "manschette": ["EPDM"]},
+     "max_c": 120}
+  ],
+  "temperature_limits": []
+}

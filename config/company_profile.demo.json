@@ -1,0 +1,19 @@
+{
+  "_comment": "DEMO-Firmenprofil — ausschließlich fiktive Werte für die Vorführung. Gilt NUR für die Verfahren, die `python -m scripts.demo tender` als Demo markiert; es wird nie nach config/company_profile.json kopiert (dort stehen die echten Firmendaten, eine Kopie dieser Werte wird ignoriert).",
+  "company_name": "Alpenarmatur Handels GmbH (DEMO)",
+  "street": "Demoweg 1 (fiktiv)",
+  "pcode": "4020",
+  "city": "Linz (DEMO)",
+  "country": "AT",
+  "founded_year": 1998,
+  "annual_revenue_eur": 12500000,
+  "employees": 42,
+  "certs": ["ISO 9001"],
+  "haftpflicht_deckung_eur": 5000000,
+  "pq_registers": [],
+  "qes_available": true,
+  "russia_declaration_clean": true,
+  "manufacturer_certs": {
+    "demo-armaturenwerk": ["DVGW"]
+  }
+}

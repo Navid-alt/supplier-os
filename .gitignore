@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+db_data/
+node_modules/
+ui/dist/
+# local tooling config
+CLAUDE.md
+.claude/
+*.tsbuildinfo
+
+# manufacturer catalog data (fetched, not distributed)
+_ari_datanorm*
+DATANORM.*
+HANDOFF*.md
+_ksb_datanorm/
+_gaeb_samples/
+_ebro_datanorm/
+raw_store/
+config/company_profile.json
+config/matching_rules.json
+evidence/
+backups/
+
+# demo video tooling (demo/record_video.py): scratch + outputs never tracked
+demo/.video_tmp/
+demo/Supplier-OS-Pitch-Pack*/
+.venv-video/
+*.mp4
